@@ -1,0 +1,12 @@
+name = "Create Aeronautics: Ultimine Compatibility"
+filename = "aeroultimine-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "37fca2f9e62135cfc78fedf2f05c3acc09af1bec11e9439c23a46a978a563e20b73f2ffc3f42616c2a0a9c996aac58799b14cfbacd30b40faf44fc9e661884d4"
+url = "https://cdn.modrinth.com/data/aWF7WsUo/versions/lbesdocO/aeroultimine-1.0.0.jar"
+
+[update.modrinth]
+mod-id = "aWF7WsUo"
+version = "lbesdocO"
