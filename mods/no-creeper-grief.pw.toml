@@ -1,12 +1,12 @@
 name = "No Creeper Grief"
-filename = "no-creeper-grief-v.1.2.0.jar"
+filename = "no-creeper-grief-v.1.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "ac73f10f5ca75e233d0b0e796bbd5363bf782e09fc486d332e78f8f7d679fdbe03adbcf402a110d689e9a5f814b36f6649f718b48ed2ccb05098955574fbcc62"
-url = "https://cdn.modrinth.com/data/flHpkyzN/versions/YouE7Rzi/no-creeper-grief-v.1.2.0.jar"
+hash = "c105566d680e0ce2207e92495d62b13575c8383246b661a4ad68c7b3c0a926f4aaef35f6ccd275f4a4f957dce1c0171dac438aa8cf2c7c4fdff7ec9480dc11f9"
+url = "https://cdn.modrinth.com/data/flHpkyzN/versions/qYqbj3CB/no-creeper-grief-v.1.1.0.jar"
 
 [update.modrinth]
 mod-id = "flHpkyzN"
-version = "YouE7Rzi"
+version = "qYqbj3CB"
