@@ -62,7 +62,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/azurelib.json"
-hash = "0e16b69d8ff953294280e955969f24aa49d2dd19cbc8eeab166715a7dd969e43"
+hash = "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109"
 
 [[files]]
 file = "config/bettercombat/client.json5"
@@ -230,7 +230,7 @@ hash = "86e4b1ba24efec03033558eef2a07019ecb26fb35e747ccf744d3d1295b3e900"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8d0cef8b640f939a0bb320204f005fd69ea28e112bc02f88490b04ffa623eab5"
+hash = "e3fe82af726ffa82fc0442f3942dd8b5274a1009d980d5893a8582a1651689c9"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -270,11 +270,11 @@ hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "4e395027c7c2a51d46d59a216d5d1950e37c54adc1a816cd40f3865daf5e5cfc"
+hash = "acab10127c88d448606618a7c638863506f00992b102c0907e150058642b2233"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "1694a2e97c184ca074891ca5dd8252308ad3b4803a3d6c3e46a91a95a60ff521"
+hash = "e4d509fce5e73ae28687d50fe5dd25f559c8e2970d6da6df985f16cb5d628bc5"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -314,7 +314,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "506e0ab5f155f4503d81303c53a41a6ae636d356b2acb8c33b6ad6699eeae001"
+hash = "0d504a4b4724968ca1b7454d1618f5787629b4cab21f85b4a3fbd666011dbaf5"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
@@ -409,12 +409,24 @@ file = "config/powergrid-common.toml"
 hash = "a719e4917f3fadb3246f42d3d85169a1d2729079cf04020e8b9fea5fd059d798"
 
 [[files]]
+file = "config/punchy/menu_prefs.json"
+hash = "8fae0daf199c4ccab7961d5f67cd3fb222f43f3f635adc4c424d48a5ea7ec857"
+
+[[files]]
 file = "config/punchy/punchy_config.json"
 hash = "8b725507ccd0b2bf944b6dd3453796c409540e528a6c53d71e69b263bfb8a31d"
 
 [[files]]
 file = "config/punchy/triggerable-keybindings.json"
 hash = "9148991f4ec6e759cf2b45ea60f02650959b8a3f6ed5b16522ed5ed63cfcf3ea"
+
+[[files]]
+file = "config/punchy_moves/camera.json"
+hash = "ba1ee19bb4f82b2462b6087da65b21482ce26b229b968a53ef0ea4b42b6f3746"
+
+[[files]]
+file = "config/punchy_moves/tutorial_seen_v1"
+hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
 file = "config/refurbished_furniture.client.toml"
@@ -666,7 +678,7 @@ hash = "f8db7244291ff392987b7f2d3ea9a9f67005791c9f12ed8109ffd489a8df306b"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
-hash = "73b669122de4624dcf378dcb2a6deda874e04defa2fff0bbf52b83c18655ce11"
+hash = "546faac54bdac2b781b62b4654db6084da1fc4cbf69de79b1da0fb6f43c1654a"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap2.config"
@@ -786,11 +798,6 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "ab8fa9218cc538133f89aea2fe097803927b56977c5c90ca345db404078fa92e"
-metafile = true
-
-[[files]]
-file = "mods/combat-roll.pw.toml"
-hash = "6030510ef746f0b0941a5b0dca27b2fa057d4559557deadaebde48594a5b1eda"
 metafile = true
 
 [[files]]
