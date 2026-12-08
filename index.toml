@@ -230,7 +230,7 @@ hash = "86e4b1ba24efec03033558eef2a07019ecb26fb35e747ccf744d3d1295b3e900"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e3fe82af726ffa82fc0442f3942dd8b5274a1009d980d5893a8582a1651689c9"
+hash = "bf53d6fa5578219f0f00cf35c012ecda1f2f1b5bf8848f3bca262dd0b648b229"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -270,11 +270,11 @@ hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "acab10127c88d448606618a7c638863506f00992b102c0907e150058642b2233"
+hash = "15c9433b2a64df35144f0899c0d6119ba29cba35a18c728d806d3188dff1785e"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "e4d509fce5e73ae28687d50fe5dd25f559c8e2970d6da6df985f16cb5d628bc5"
+hash = "a8d980d485468f092a7c269c17a66eb4a9c4a215d52c2779aa6840d9a2756e50"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -314,7 +314,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "0d504a4b4724968ca1b7454d1618f5787629b4cab21f85b4a3fbd666011dbaf5"
+hash = "cf0ad8c272b526043788237f6ada5e79f41e5f19a787c194baf0651205b2cef8"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
@@ -1323,4 +1323,64 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "a335b07c159676e304ceadeccee3c69312f9ea337c604fd29ac572c20bb8882f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bare-bones.pw.toml"
+hash = "9b8cd90df2d95da4a2ba4dcaaea69014e59131ccc94bb29a7704a0695c686823"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-lanterns.pw.toml"
+hash = "b6117f217b03fe6408fbb747780fb5522238cbb41cd81be4f55387888a41b8d9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cubic-sun-moon.pw.toml"
+hash = "f70635b1054a789c0ed67a388da5c676ba4006b172d2e02167ff1b10309f8a68"
+metafile = true
+
+[[files]]
+file = "resourcepacks/dramatic-skys.pw.toml"
+hash = "01340b93bd6adf30d989e8e5a801b12cfb87ed629fc043d9e6e743c3494816cd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/faithful-32x.pw.toml"
+hash = "46bb784bbccb8ee2b3ab0bff93e7d7e7693b58bd242bff67918b794e43a092d1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/faithful-64x.pw.toml"
+hash = "f21285e50f273908312b0bfb9e4d61e7850b679e3f25bbf15133b86c011ae0c2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-extensions.pw.toml"
+hash = "ef28de8eba4933dd262da38ca66f59d381f1ad9362f55edf36fe4d550a9411bf"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "4eae76e6eb0914e930f05210830745b8278d4d5f7e1a424e127da9bfd1355b3c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/qraftys-capitalized-font.pw.toml"
+hash = "a0c90fb953f61500451cf5eb571584fa4a37f34cc65a6525188a548e8e39de89"
+metafile = true
+
+[[files]]
+file = "resourcepacks/simply-swords-reforged.pw.toml"
+hash = "fa073d730efd0e955779a90d55cbbc23f6986019dd78897b01eed338bb595430"
+metafile = true
+
+[[files]]
+file = "resourcepacks/tools-and-utils.pw.toml"
+hash = "0260eb7e9279eb3c9c2f9880ee680cc65d01a73a3af4dc2e369f73f933dbfc84"
+metafile = true
+
+[[files]]
+file = "resourcepacks/tras-fresh-player.pw.toml"
+hash = "8ba173074ea369a0f3b437e4e2473dbce52e75ba11a5ac5984da975c8b6a3d97"
 metafile = true
