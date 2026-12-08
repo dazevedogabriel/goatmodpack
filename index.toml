@@ -1356,6 +1356,11 @@ hash = "f21285e50f273908312b0bfb9e4d61e7850b679e3f25bbf15133b86c011ae0c2"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fluid-foolish.pw.toml"
+hash = "ea99ad9b3ab947b0364f3b502ada4d881d138fcf9a363927d8169d544541ff01"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
 hash = "ef28de8eba4933dd262da38ca66f59d381f1ad9362f55edf36fe4d550a9411bf"
 metafile = true
