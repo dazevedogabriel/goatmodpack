@@ -645,6 +645,11 @@ hash = "2bbc6dc8b4a76f76d48fdd1f2ec3b7fffee2366a6a4577b401bceb85305563fd"
 metafile = true
 
 [[files]]
+file = "mods/better-combat.pw.toml"
+hash = "68d7fc4f93ae7945da2a7a192fde32c3cab6c502125c448401b921c50e202d80"
+metafile = true
+
+[[files]]
 file = "mods/betterf3.pw.toml"
 hash = "76c4272a45dfe3a01508e54b3d2e36d2b4ccc845a683efe20cf324ee88e4f17a"
 metafile = true
@@ -667,6 +672,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "ab8fa9218cc538133f89aea2fe097803927b56977c5c90ca345db404078fa92e"
+metafile = true
+
+[[files]]
+file = "mods/combat-roll.pw.toml"
+hash = "6030510ef746f0b0941a5b0dca27b2fa057d4559557deadaebde48594a5b1eda"
 metafile = true
 
 [[files]]
