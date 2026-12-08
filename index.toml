@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CustomSkinLoader/CustomSkinLoader.json"
+hash = "8abb06e1c8f65d4beed6844b7dbf5e842db5fefd15fd868ed8eb0c4e0089b135"
+
+[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -651,6 +655,38 @@ hash = "a7a8f1d8bb8c87e6eee42ae6f87dc63506be52db2bdc772044b8fe04bd2aeb80"
 [[files]]
 file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.core.config"
+hash = "92d2165a9975f25641d35d0576eeecc96eca5697e797e1b28a3953616da22db7"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.fullmap.config"
+hash = "f8db7244291ff392987b7f2d3ea9a9f67005791c9f12ed8109ffd489a8df306b"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap.config"
+hash = "73b669122de4624dcf378dcb2a6deda874e04defa2fff0bbf52b83c18655ce11"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap2.config"
+hash = "0f5a12811b9b6d9a1f2ed2a11eedec71bfd442a957f80af0c16e3c8afc3a0f68"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.rendering.config"
+hash = "2c972cc8c471db3ed535dbd87a8413cba71e9e7495525967371d1a4a4cc32808"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.topo.config"
+hash = "0b75f7e11579d6a5c2dad30e933d22997c2c73687e07b8c0525cd657f2004fbf"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.waypoint.config"
+hash = "b184a21dfa2283441aa7a0d226ea7bc28b7f171371f5aa6ed08c99d19d289cdb"
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.webmap.config"
+hash = "23d92ec7d588e7791ab1fafbd0f8db15b6b77b3b83155f66e4ff30f3a498b314"
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"
