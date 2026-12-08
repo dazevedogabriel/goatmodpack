@@ -1,5 +1,33 @@
 {
+    "Features": {
+        "enable_auto_refill": {
+            "value": false
+        },
+        "enable_profiles": {
+            "value": false
+        }
+    },
     "ModSettings": {
-        "first_run": false
+        "for_modpack_devs": true,
+        "first_run": false,
+        "enable_profiles": {
+            "value": false
+        },
+        "enable_auto_refill": {
+            "value": false
+        }
+    },
+    "GuiSettings": {
+        "enable_inventory_settings_button": {
+            "value": false
+        },
+        "show_move_all_button": {
+            "value": false
+        }
+    },
+    "EditProfiles": {
+        "enable_profiles": {
+            "value": false
+        }
     }
 }

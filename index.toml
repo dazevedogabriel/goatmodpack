@@ -230,7 +230,7 @@ hash = "86e4b1ba24efec03033558eef2a07019ecb26fb35e747ccf744d3d1295b3e900"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e00d58a105e7ef7a2af38e366a8da24bc4e6a347ceb1400477930ff42abcfcf4"
+hash = "8211ef07f1a9613354387b7a7abc0119fa4f0d7613f5854980f3b1e83523a081"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -270,11 +270,11 @@ hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "6bc600daed77543cab986db0d7b8a219c434e5379435859cbd3d9d2d2bb46073"
+hash = "e39663a4debb1645c0167c5693fdac5f50cffb1b26e24baf42adea002873e126"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "249f6ec07c4ea7e19cf3244e138d478db3ce80bdc5fcd422a842df230a471924"
+hash = "4bb9f7e4ab9a14a761917e39cfa0ab794a00c71b2ee86ff08e507b9f3353c33d"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -301,8 +301,12 @@ file = "config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.js
 hash = "ca413dea02cce69c69dccdc525fb0ec013236876eff2d142772c68db3d772d3a"
 
 [[files]]
+file = "config/inventoryprofilesnext/integrationHints/sophisticatedbackpacks.json"
+hash = "b830e50e69c04a351aa5d2c7518e3952a2f05b60a7cef1e88584d97ae99b61b5"
+
+[[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
-hash = "a44027e5b5bf7106a7657a84978cbdb46b0d55ac9db0cf77636d4670c4ebfdc3"
+hash = "515b336cea969ce0439cdfddfc45fdc5859fb8a58eacf0a48c16a27dee59d82b"
 
 [[files]]
 file = "config/inventoryprofilesnext/villager-trading-config-v2.json"
@@ -314,7 +318,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "dbab12203341eca755afc1b5cf08bcb3862dd7e5d34feb44562d5551e0527f79"
+hash = "d553fa8d96954fb2e6168b940572cb7cd6834b008fa919e879ee935c60df9d2a"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
