@@ -25,6 +25,10 @@ file = "config/accessorify/config.toml"
 hash = "b45491c0af074738d1ca32b69fc41f4035d9ade07f4c0608e1fa6d3f972bf7d0"
 
 [[files]]
+file = "config/aces_spell_utils-client.toml"
+hash = "82821bf871430779149bfac29b32af84004b3c190d58413644d312c58c35f639"
+
+[[files]]
 file = "config/aeronautics-client.toml"
 hash = "27ff265934c173ba8a925505f3a1423bbe20cd5adbf8410bb6c921e318b62e6a"
 
@@ -53,6 +57,26 @@ file = "config/artifactscrafting-common.toml"
 hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
+file = "config/azurelib.json"
+hash = "0e16b69d8ff953294280e955969f24aa49d2dd19cbc8eeab166715a7dd969e43"
+
+[[files]]
+file = "config/bettercombat/client.json5"
+hash = "2d853633deff976b16e7e973c168134886fe8c06ec5108a077d835db97b5ff18"
+
+[[files]]
+file = "config/bettercombat/fallback_compatibility.json"
+hash = "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
+
+[[files]]
+file = "config/bettercombat/server.json5"
+hash = "3f50d34e55861d3ca4d9557bf21c154d297abe01f37d11c6a84d70a2255b5e83"
+
+[[files]]
+file = "config/bettercombat/weapon_trails.json"
+hash = "fd14cc025b6d6c54bc2ddff136f0298c0ba132dbe98c2c9c845b47b8286fc45c"
+
+[[files]]
 file = "config/bookofdragons-client.toml"
 hash = "7bd9305eef81bf695b01016ee5e0fd666e7ce09c18bf0c477657e39637909c35"
 
@@ -75,6 +99,18 @@ hash = "a83db10f4450e21761559465b75388c115d3f0d899b368e1124f380d49b737a8"
 [[files]]
 file = "config/cataclysm-common.toml"
 hash = "61926b9ce81d6d44ac25e367b67e5642235fa026e6dddd6be54e0c2965570cc7"
+
+[[files]]
+file = "config/combat_roll/client.json5"
+hash = "e9714f119c3862a898e53eab1a4ba6220a2194a5bdf0aea86623042d6cbf57e3"
+
+[[files]]
+file = "config/combat_roll/hud_config.json"
+hash = "cc0fd7f0a6ba482ad46a0078ce3f01984d9e187ca78499e4381112d31bea5271"
+
+[[files]]
+file = "config/combat_roll/server.json5"
+hash = "6c3ec2b2926b78c73dddf0cfedaf483efb7c3fe8a093f557e560ab280a0683f4"
 
 [[files]]
 file = "config/copycats-client.toml"
@@ -141,6 +177,10 @@ file = "config/dndesires-client.toml"
 hash = "4e031d691b0ba66366b0cdecc34925f540feec7f3b4617c572f0a0dee63e172f"
 
 [[files]]
+file = "config/emf_compat.json"
+hash = "840e66ab53723e91c5d48bb2f8d495860a55e24364bace65b06d25a731097643"
+
+[[files]]
 file = "config/emi.css"
 hash = "ef29ffa364bb9d68611e126c57a99c3a0aa29f3c080dd935ffbcd66cf17691e6"
 
@@ -186,7 +226,7 @@ hash = "86e4b1ba24efec03033558eef2a07019ecb26fb35e747ccf744d3d1295b3e900"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "44143b7e64cdad21b33c68d9d8e0e53c65ee0cfd7ec990b00e64254a78352bad"
+hash = "8d0cef8b640f939a0bb320204f005fd69ea28e112bc02f88490b04ffa623eab5"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -226,11 +266,11 @@ hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "398441c3dc42c526af5fb69893ba5faa361178c2cf6b79bdb1849780d359169b"
+hash = "4e395027c7c2a51d46d59a216d5d1950e37c54adc1a816cd40f3865daf5e5cfc"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "c1ce1f8b82ef737d4da71d47e137cab701817b73e931f276250432252cbad10b"
+hash = "1694a2e97c184ca074891ca5dd8252308ad3b4803a3d6c3e46a91a95a60ff521"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -270,7 +310,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "50d3ff568317180b2c9ec87964e6bdce6149b4cc5efe939e7b30ef1a768547da"
+hash = "506e0ab5f155f4503d81303c53a41a6ae636d356b2acb8c33b6ad6699eeae001"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
@@ -363,6 +403,14 @@ hash = "22fd5be0f190b1ac641557360d5ba104807726dcd4bb612744cc1c2fa94d2c12"
 [[files]]
 file = "config/powergrid-common.toml"
 hash = "a719e4917f3fadb3246f42d3d85169a1d2729079cf04020e8b9fea5fd059d798"
+
+[[files]]
+file = "config/punchy/punchy_config.json"
+hash = "8b725507ccd0b2bf944b6dd3453796c409540e528a6c53d71e69b263bfb8a31d"
+
+[[files]]
+file = "config/punchy/triggerable-keybindings.json"
+hash = "9148991f4ec6e759cf2b45ea60f02650959b8a3f6ed5b16522ed5ed63cfcf3ea"
 
 [[files]]
 file = "config/refurbished_furniture.client.toml"
@@ -620,6 +668,11 @@ hash = "1798592f8d3c07dd239a433326c0b61076ff503720c857063703a0ebe8b5b010"
 metafile = true
 
 [[files]]
+file = "mods/aces-spell-utils.pw.toml"
+hash = "14b0703ea08489ba13a20b55df4a2d88315e3b7a32436b23139a046fa0deca9d"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "04c92feb798de8766a27a5810b44e8fc5ac6f711dff4d1ad04ef612fc29ee3c1"
 metafile = true
@@ -640,13 +693,33 @@ hash = "2d467a399a525cf3444a03ae7168d03088b16ae49c83a9de9ecba27f9de57ed2"
 metafile = true
 
 [[files]]
+file = "mods/azurelib.pw.toml"
+hash = "70e1cf42c8e74266c0b3122541c25be2556867ce8e22039fd809e9730c97ea94"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "2bbc6dc8b4a76f76d48fdd1f2ec3b7fffee2366a6a4577b401bceb85305563fd"
 metafile = true
 
 [[files]]
+file = "mods/better-combat-aeronautics-compat.pw.toml"
+hash = "994bb639f45dda081947e939f30bcbae4bb375030c60fe5e6040c1de1abeb68b"
+metafile = true
+
+[[files]]
+file = "mods/better-combat-x-cataclysm-spellbooks-compatibility.pw.toml"
+hash = "e4bf02ccc55cfd1dcc829e9e0beb0ae8bbb3ee3de121303711d654bb8f4863cb"
+metafile = true
+
+[[files]]
 file = "mods/better-combat.pw.toml"
 hash = "68d7fc4f93ae7945da2a7a192fde32c3cab6c502125c448401b921c50e202d80"
+metafile = true
+
+[[files]]
+file = "mods/bettercombatpunchyfix.pw.toml"
+hash = "a2d4807d315fe83d48a8f47a15a4df9bd52a42cd31cbfeceddd33ad410059d20"
 metafile = true
 
 [[files]]
@@ -662,6 +735,11 @@ metafile = true
 [[files]]
 file = "mods/bridging-mod.pw.toml"
 hash = "5f1b929d1c53f7c868f99853588e706a9d3e499e22295aea4506c4d845a6396a"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-spellbooks.pw.toml"
+hash = "5d2c594f5a59f7474b308bdcecf1a78f6ec072899f9458c18408bc66dc1fd389"
 metafile = true
 
 [[files]]
@@ -800,6 +878,16 @@ hash = "b1c30025ec069caf4d8c3e9a69149ba5f936b9c02487e07957d2d2a04c479735"
 metafile = true
 
 [[files]]
+file = "mods/emf-compat-better-combat.pw.toml"
+hash = "9761e4d1c8968a56afbc54c14a04b980688da604f4ff01a654bb908d80d576f4"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-core.pw.toml"
+hash = "999725e5602230883207f20458396f79d9cb732091ddac901e1c9ae86d248098"
+metafile = true
+
+[[files]]
 file = "mods/emi-create-schematics.pw.toml"
 hash = "eb18475b4ee82db5da179f5fea3b3af1a6f278e2153c1ffb581eb085f91583f4"
 metafile = true
@@ -857,11 +945,6 @@ metafile = true
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
 hash = "bf2b94ae57cd66e7f153aa94f32701c2076f07aa529682c3d53881117d0b86a3"
-metafile = true
-
-[[files]]
-file = "mods/epic-fight.pw.toml"
-hash = "e224def87a96a57f0f322ccab239fb83e149cf71628340d4f0cd51cf454c673c"
 metafile = true
 
 [[files]]
@@ -1072,6 +1155,16 @@ metafile = true
 [[files]]
 file = "mods/power-grid.pw.toml"
 hash = "295697a6480933011f4777108cfff8af6aaa6df1481ee420fbdd866c27281d4d"
+metafile = true
+
+[[files]]
+file = "mods/punchy-fpa.pw.toml"
+hash = "ec40a084d452f0782707b3bb100975cbdb4c563823e538d5c4ef66b3d3f0f603"
+metafile = true
+
+[[files]]
+file = "mods/punchymoves.pw.toml"
+hash = "1f26cd3eecf47c7b6423849f062e11938da1f8c9d0dbd717c19ce4455eceab05"
 metafile = true
 
 [[files]]
