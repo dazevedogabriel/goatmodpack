@@ -62,7 +62,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/axiom/.axiom.json.backup"
-hash = "e71c6dba758928ade626dfa447f88a449cdf21dc7bd01080a327dfd0f8e284f7"
+hash = "6cad06f64f302e064f11eb3c5ad56ee8881da0345f558e877c6b5b17af330b34"
 
 [[files]]
 file = "config/axiom/axiom.json"
@@ -75,6 +75,26 @@ hash = "810745fa03411159209ea66efa548963d226fb6a0a8dc358c702497fe0b74600"
 [[files]]
 file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry1.hist"
 hash = "59fba199fd85e51231fefdb27e149fa883bc3f767ad633695d533dd8f6eaf1a0"
+
+[[files]]
+file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry10.hist"
+hash = "d7f2e24e7179e5fd4fbcd00286720f9a947250925165e198301cec5757743fec"
+
+[[files]]
+file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry11.hist"
+hash = "2dca0249cdcd8fa2a1c0543c7937127dff89158393a6e3f17763e9921bb60fc0"
+
+[[files]]
+file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry12.hist"
+hash = "5c91583b0779dbecfa4427f083c0ef3b71e793286a6fa6597528f2867db9879f"
+
+[[files]]
+file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry13.hist"
+hash = "a193ca613fecc7e37210f5f740c80eeac074cfa77847a63915efc9a34af57eaa"
+
+[[files]]
+file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry14.hist"
+hash = "5e76abfd4a9b5a66dd3f9ccc2130a5f32f4a9877fdc6d15031f17da03d3df371"
 
 [[files]]
 file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry2.hist"
@@ -105,12 +125,16 @@ file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry8.hist"
 hash = "d4bf74312bce3c5ab80b4976103a1d7b0ed892bbf88c9eb7bd05031ab3ccf390"
 
 [[files]]
+file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/entry9.hist"
+hash = "b5012e24841a969311ff5e22c719353d1c1d1adfa083bde8937a40361fb0e247"
+
+[[files]]
 file = "config/axiom/history/Multiplayer/127.0.0.1/Overworld/position"
-hash = "8a45acd928c1bc1e351a5762d7d9bd3fae8d0bbaca02628e4c0fba3a0481b471"
+hash = "dcf6eb6f605d5bf0c1a5389b8f89a53b102edb87cebb966b846ebde5ffbe47e3"
 
 [[files]]
 file = "config/axiom/hotbars/127.0.0.1"
-hash = "aefa75b3c22b44d18aae0c262990a5bafb3b24f2e8f38d4381a0f5c39642f3ad"
+hash = "f0d13ec16950cb80d7dc7c28613c78353f9f134215999aa7892fe4f2e613e1e3"
 
 [[files]]
 file = "config/axiom/imgui.ini"
@@ -290,7 +314,7 @@ hash = "86e4b1ba24efec03033558eef2a07019ecb26fb35e747ccf744d3d1295b3e900"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "0560a3287178cd4404bfc6222e48cdc08fc895639342c407b4dbbda770bcffd0"
+hash = "3b5cd1e4c4a494a65a273160110530607fa40f07755773c09a045a7e2e4af0a3"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -329,12 +353,16 @@ file = "config/fzzy_config/search.toml"
 hash = "103317c4c1c5ae1421946c921428cbfbd9b2a17ee37115d9778d0b22e3b64e19"
 
 [[files]]
+file = "config/handson_delight-book.properties"
+hash = "d9607b0462beb54b09cd63cbf1fd9bbda97cc62e37de9abc6e0dc890531c9843"
+
+[[files]]
 file = "config/handson_delight.properties"
-hash = "2ce0943218e90abb20c2a296ac709bcc264ccb242fddcd51fa51ba3bd3008540"
+hash = "a8a85ded2a61f9988b3d7ef395ef88e6fc6eefebf885f631540fd512d5737b5c"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "9bdb23c8d07d7906068c9d751e2771344d7eaa71b2099ebb0731f84f470567b5"
+hash = "12441663b231e13f0cc0d1a1b2f5b86dedfb281b433448b53cc02fc013f117cb"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -378,7 +406,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "1417f58a624c23d5f190daa0ebcb906c69252c2157e662ba0de941a016d0fcb2"
+hash = "059ffe2e99ad81913ba065dc33d1336c64796d90289ba74681458d3a9ab494a3"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
@@ -746,7 +774,7 @@ hash = "f8db7244291ff392987b7f2d3ea9a9f67005791c9f12ed8109ffd489a8df306b"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
-hash = "3c53ac6e9d3ebc3e015708747aa29baa29ccda4ee789f71a23ee36e25669d2b3"
+hash = "0acc39086b3417d90998741f725d8858f6da1cacc2adc8e45aef5fb3ed182d09"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap2.config"
@@ -1275,7 +1303,7 @@ metafile = true
 
 [[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "ef83c1a8d42dae080cf477db941f276e9519003d8baef8a08c4fb1a3323d5c39"
+hash = "8912c993632b7f7893aaf221539e3efed1295096113d0e08819a92016444a5e0"
 metafile = true
 
 [[files]]
