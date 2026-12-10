@@ -134,7 +134,7 @@ hash = "dcf6eb6f605d5bf0c1a5389b8f89a53b102edb87cebb966b846ebde5ffbe47e3"
 
 [[files]]
 file = "config/axiom/hotbars/127.0.0.1"
-hash = "f40388d88ca014127f91fb40647dc488800e8273dd009f1f5939a0b6b14bbb91"
+hash = "3bd46b021e0396513803d2bc1675b201c79980ac46bb2f161fd142b258d8d4e8"
 
 [[files]]
 file = "config/axiom/imgui.ini"
@@ -826,7 +826,7 @@ hash = "f8db7244291ff392987b7f2d3ea9a9f67005791c9f12ed8109ffd489a8df306b"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
-hash = "0acc39086b3417d90998741f725d8858f6da1cacc2adc8e45aef5fb3ed182d09"
+hash = "3c53ac6e9d3ebc3e015708747aa29baa29ccda4ee789f71a23ee36e25669d2b3"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap2.config"
@@ -1059,6 +1059,11 @@ hash = "ebd38598ae707b213e106e93ac5c6bb1d28800edc8393e43aab362ba0ce30c12"
 metafile = true
 
 [[files]]
+file = "mods/cut-through.pw.toml"
+hash = "f7a44d8c76048b26a9a3f29406f7364f388ef3b023bc6de73cffcb8e42c6fe6e"
+metafile = true
+
+[[files]]
 file = "mods/diegesis-api.pw.toml"
 hash = "d0afd7b42222b44b8825e29b4b1ab32bae0960cbc368c162604cb5cd51aa5d4f"
 metafile = true
@@ -1066,6 +1071,16 @@ metafile = true
 [[files]]
 file = "mods/distraction-free-recipes.pw.toml"
 hash = "b1c30025ec069caf4d8c3e9a69149ba5f936b9c02487e07957d2d2a04c479735"
+metafile = true
+
+[[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "e75fc90e9e6635e1afc0753899b47bd3588b957475d87c0bf6529802628c69ea"
+metafile = true
+
+[[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "ddc345709f3dffcce597dd37ab8fc4ef7ea1612d33e17153d5b2b552baa79a64"
 metafile = true
 
 [[files]]
@@ -1121,6 +1136,11 @@ metafile = true
 [[files]]
 file = "mods/emixx.pw.toml"
 hash = "0289aa70c33eb020e6c3b9612b1c8a1cbeb856a2e1e13ea2408e989218853a69"
+metafile = true
+
+[[files]]
+file = "mods/enchanting-infuser.pw.toml"
+hash = "0d28ef9356a34d8b6bb1644cd7caa052f5af90caab1658273a2c73598584043c"
 metafile = true
 
 [[files]]
@@ -1294,6 +1314,11 @@ hash = "afc39eff2a50cdd1d6b19bd08c8efbe744951bc1de528654234f14de9951335b"
 metafile = true
 
 [[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "620ace1a1e5d1b8be903d45ebfd1ee0cd546773c2b00418f84a8c02817d20982"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "1454e01444a60931b0f5396acb42a98bb7139d7eb845eec93f76b92255336856"
 metafile = true
@@ -1331,6 +1356,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "f1fc30763a83e01e7e5616b61d5e3ebdbcf354de4eeb32845f06fc609e42df81"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "f7e911a5d6f4360bdce2a4f874630838e92f1b7a35058d474dfe89d87bbc0a68"
 metafile = true
 
 [[files]]
@@ -1381,6 +1411,11 @@ metafile = true
 [[files]]
 file = "mods/particle-core.pw.toml"
 hash = "454514dab9d927812cc3168e30bcdd98a50e7e901a6049025475639c3ea7858d"
+metafile = true
+
+[[files]]
+file = "mods/pick-up-notifier.pw.toml"
+hash = "2c339c0ab5286583bae05f29723a3d6b2af778cb9c313099d378b8beeb26f495"
 metafile = true
 
 [[files]]
@@ -1489,6 +1524,11 @@ hash = "094683a8d4577c2dc987cab851931e9b3bc24bb3624ee74256c74b863da0eda3"
 metafile = true
 
 [[files]]
+file = "mods/stoneworks.pw.toml"
+hash = "c0d367bac62a4aa8078edda0c4afd21fec07a84a8057ee54dfcaf360bf82fe85"
+metafile = true
+
+[[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "144e9e82d75e373525b54110afba8fe55e2e570296a4cc4dfe84f4e6329e3933"
 metafile = true
@@ -1516,6 +1556,11 @@ metafile = true
 [[files]]
 file = "mods/veinminer.pw.toml"
 hash = "7ed02520ae6c876d5051f502043b524b142371ef084781272549bbb8783e9d9a"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "ad3a7ccf2b9a82df5f61c40a28e92fa166ca29a35de58f2fb4da4b7853be27ed"
 metafile = true
 
 [[files]]
