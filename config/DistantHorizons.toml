@@ -1,0 +1,16 @@
+[client]
+
+	[client.advanced]
+
+		[client.advanced.graphics]
+
+			[client.advanced.graphics.quality]
+				# Raio do DH em chunks: 128 = ~2 mil blocos para cada lado (256 levava horas para gerar)
+				lodChunkRenderDistanceRadius = 128
+
+[common]
+
+	[common.worldGenerator]
+		enableDistantGeneration = true
+		# SURFACE: só relevo, sem árvores/estruturas. Bem mais rápido que FEATURES e quase igual de longe.
+		distantGeneratorMode = "SURFACE"

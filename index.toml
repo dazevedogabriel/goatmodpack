@@ -5,6 +5,10 @@ file = "CustomSkinLoader/CustomSkinLoader.json"
 hash = "8abb06e1c8f65d4beed6844b7dbf5e842db5fefd15fd868ed8eb0c4e0089b135"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "afe0404aec1a27b21ddca25c4eca16c73c45aca0acb4162cea12490aaaffeea6"
+
+[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -894,6 +898,11 @@ hash = "70e1cf42c8e74266c0b3122541c25be2556867ce8e22039fd809e9730c97ea94"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "15dbe36cc6c7490b56665b3e4887c09805441bb49d947a20a1da0820406ae8de"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "2bbc6dc8b4a76f76d48fdd1f2ec3b7fffee2366a6a4577b401bceb85305563fd"
 metafile = true
@@ -936,6 +945,11 @@ metafile = true
 [[files]]
 file = "mods/cataclysm-spellbooks.pw.toml"
 hash = "5d2c594f5a59f7474b308bdcecf1a78f6ec072899f9458c18408bc66dc1fd389"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "be1a9126f88d2ef4a00791835aebee594b6a126e4c52762f81478665f7d2bed2"
 metafile = true
 
 [[files]]
@@ -1069,8 +1083,18 @@ hash = "d0afd7b42222b44b8825e29b4b1ab32bae0960cbc368c162604cb5cd51aa5d4f"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "772e991a6e3a14214f6a27c5d49dc21163ff19e712c6bbfbc543ac73db44f4ed"
+metafile = true
+
+[[files]]
 file = "mods/distraction-free-recipes.pw.toml"
 hash = "b1c30025ec069caf4d8c3e9a69149ba5f936b9c02487e07957d2d2a04c479735"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "5f2d1d97cbf93b12d3be0c6f2c8f2d299c99344ab8dbdf698d1508c04ede4114"
 metafile = true
 
 [[files]]
@@ -1231,6 +1255,11 @@ metafile = true
 [[files]]
 file = "mods/handson-vanilla.pw.toml"
 hash = "8c127b0f776085672d3ac0692fa04dffe559be0f8b8b420c5fe467fb4041ce24"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "e47e7284c4ef25ae1668e0a7e41e5ac4a76ee43668b5705540fe500a33f54b45"
 metafile = true
 
 [[files]]
@@ -1396,6 +1425,11 @@ metafile = true
 [[files]]
 file = "mods/no-creeper-grief.pw.toml"
 hash = "1dc65e79b52aab8042b57bc6a3ace04670ee4e1b5c0e3a4e9ec4b368a4b04b8f"
+metafile = true
+
+[[files]]
+file = "mods/noisium.pw.toml"
+hash = "7739abdb19f69c9b381f8a03ceb29d1da7855544f2ca2b6cc118afef9b886e1b"
 metafile = true
 
 [[files]]
