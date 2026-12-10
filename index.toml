@@ -5,6 +5,10 @@ file = "CustomSkinLoader/CustomSkinLoader.json"
 hash = "8abb06e1c8f65d4beed6844b7dbf5e842db5fefd15fd868ed8eb0c4e0089b135"
 
 [[files]]
+file = "config/.sereneseasonsplus-descriptive-config-reset.done"
+hash = "f1ceb92d0b8b72485894a12f2e434f475a127d59cae046ee5843be6318f6745e"
+
+[[files]]
 file = "config/DistantHorizons.toml"
 hash = "a3abfad96e4b8e3645fec76c3d539e59dcb42b3f2aa7b95936acb3a54d51f9cb"
 
@@ -45,6 +49,14 @@ file = "config/aeroultimine-common.toml"
 hash = "803c7921301fe19f4f08e917768a10af23b44550aaefce689599b3fe5fdf017f"
 
 [[files]]
+file = "config/alpinewhispers-common.toml"
+hash = "4f36f3189758126c55ea0f0aabb48599408a50fdb74f2df0791b71e8db5e3495"
+
+[[files]]
+file = "config/alpinewhispers-startup.toml"
+hash = "ab94e178593b74baf509d650117d22178e3570b734795a8dd85bf82ef0834b00"
+
+[[files]]
 file = "config/appleskin-client.toml"
 hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
 
@@ -66,7 +78,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/axiom/.axiom.json.backup"
-hash = "e71c6dba758928ade626dfa447f88a449cdf21dc7bd01080a327dfd0f8e284f7"
+hash = "6cad06f64f302e064f11eb3c5ad56ee8881da0345f558e877c6b5b17af330b34"
 
 [[files]]
 file = "config/axiom/axiom.json"
@@ -82,7 +94,7 @@ hash = "93023f038ac11ed4eccf07fa9e2564845af190ef24d11a6509fb399c5bd294a2"
 
 [[files]]
 file = "config/axiom/hotbars/127.0.0.1"
-hash = "de45a946e3f24f3fa2986b88f3d14f87ca2fd165055c497e18e44c8a8b9c7290"
+hash = "d33486397c03131ada7ba082de5d057e20b8d85f2e8da8addf96bad26668e646"
 
 [[files]]
 file = "config/axiom/imgui.ini"
@@ -95,6 +107,18 @@ hash = "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109"
 [[files]]
 file = "config/badoptimizations.txt"
 hash = "9a78f6fee180ae4d08ea99f9eaba3ec00ee06887f1d171152b44f4de3596ee34"
+
+[[files]]
+file = "config/bakery-common.toml"
+hash = "fa951c4a6df74a84860475b45a9240f7fe7fcb07a7f66c1f612065ae54c76b91"
+
+[[files]]
+file = "config/bakery-startup.toml"
+hash = "3c4488be5411371147b2416399d8feca9b4e1fca257e1d848ef90eb7c626ce83"
+
+[[files]]
+file = "config/beachparty-common.toml"
+hash = "48a77bd262a90c3aed23198c70d8b05905fb727180410516be4b6c26f2e9a090"
 
 [[files]]
 file = "config/bettercombat/client.json5"
@@ -113,6 +137,22 @@ file = "config/bettercombat/weapon_trails.json"
 hash = "fd14cc025b6d6c54bc2ddff136f0298c0ba132dbe98c2c9c845b47b8286fc45c"
 
 [[files]]
+file = "config/betterdays-client.toml"
+hash = "730b13a15e01a03825fc40477758799ed8801c783d9cf829867c43c1b08f7ad9"
+
+[[files]]
+file = "config/betterdays-common.toml"
+hash = "03e4858e141353192b4616f179003be4086cca2a4c22aa37872f610ac6285573"
+
+[[files]]
+file = "config/bloomingnature-common.toml"
+hash = "8b8163e275e20b2e40f5f9224636e6a91ba10960d1055e21e2ad585c364a3e92"
+
+[[files]]
+file = "config/bloomingnature-startup.toml"
+hash = "03262418f85ea88a90b14d0cbd316ce215cac1b25fabfd746b688bf263a89b15"
+
+[[files]]
 file = "config/bookofdragons-client.toml"
 hash = "7bd9305eef81bf695b01016ee5e0fd666e7ce09c18bf0c477657e39637909c35"
 
@@ -125,8 +165,24 @@ file = "config/bookofdragons/book_lessons.json"
 hash = "2b28972b57194dea230fe5febd5fd998b1212958af9c123f9c3202d19674ede7"
 
 [[files]]
+file = "config/brewery-common.toml"
+hash = "535f8ce90deba5b91a2742f570c14ba419d095b0f097f066509140cf2208a55d"
+
+[[files]]
+file = "config/brewery-startup.toml"
+hash = "040c2df24e95f0578c5e0df699809f99cb1ee3953c83057710f9c41741639824"
+
+[[files]]
 file = "config/bridgingmod.json"
 hash = "2f3b312ba9110f5af338d362b35f09c442c01cc4cb9187da9626de7cc10e2d01"
+
+[[files]]
+file = "config/camping-common.toml"
+hash = "a3039972e2b37f93b4e8bc0b2f80010c3a686d84ba145a29737e121f9bcf61a3"
+
+[[files]]
+file = "config/candlelight-common.toml"
+hash = "c5ddc260ce89c0bcf1b3d53b251541443ad29653e2ed738af940f403e9a3ba8a"
 
 [[files]]
 file = "config/cataclysm-client.toml"
@@ -290,7 +346,15 @@ hash = "86e4b1ba24efec03033558eef2a07019ecb26fb35e747ccf744d3d1295b3e900"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e0de118ea92e9e2b4c8bd6ede0804ef889d15689da68f244f1c3c8e67c79a1c9"
+hash = "60b04904e89370ae4d9702b48e7ae33353c4d81d59f2390976448eeb34ca533a"
+
+[[files]]
+file = "config/farm_and_charm-common.toml"
+hash = "6ce61fe11024f6f617f3d40aba884428278532c889d581337c8e84ee8fab195d"
+
+[[files]]
+file = "config/farm_and_charm-startup.toml"
+hash = "f4caa86174715c5d0cd8d08f376b7d6ec476a43db0d4383ab0a9e881456565aa"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -313,6 +377,10 @@ file = "config/fml.toml"
 hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 
 [[files]]
+file = "config/foundation-common.toml"
+hash = "1c44e4c655fa626d88ec8a1fd2aa23a218c0e199a6a33836be6a9ea25e14cadf"
+
+[[files]]
 file = "config/friendsandfoes.json"
 hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
@@ -323,6 +391,14 @@ hash = "5e6ea47ca65332c4f445fe9d4230486631b3dcf4fd68525fbafeefe11e770932"
 [[files]]
 file = "config/ftbultimine-client.snbt"
 hash = "67dadd3f0812bc01a0b0ca6fb204961512ce1332e97fe42dba2cb57813a496ef"
+
+[[files]]
+file = "config/furniture-common.toml"
+hash = "d3c9ca9b402731c0a7d13f066bc6c2a893059989cccd2b3a4c3320d3a5297975"
+
+[[files]]
+file = "config/furniture-startup.toml"
+hash = "c980ff83207fe788a1511859a427658cee37837f9af41575fe208e1088a46798"
 
 [[files]]
 file = "config/fzzy_config/keybinds.toml"
@@ -338,11 +414,11 @@ hash = "d9607b0462beb54b09cd63cbf1fd9bbda97cc62e37de9abc6e0dc890531c9843"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "4dbda9a085e1c30fe8d247d925d1d1b33dfa96d7afa463f0c451bf0d67485f7a"
+hash = "f71bf9ed6e4db4c7bad18d107bf10b396be085a4bd22c5e80ae5b032288221bd"
 
 [[files]]
 file = "config/handson_letsdo.properties"
-hash = "94a49cad018aa00f3c0cbd441a65f2b8b78ec363e75ecca33ef55c9eb9a3274e"
+hash = "c7f1a0a64a07fde3a0fe1688f5baf1acb3e6561d32cce171384164dde9193021"
 
 [[files]]
 file = "config/handson_vanilla-book.properties"
@@ -351,6 +427,10 @@ hash = "e6bdddf20391584d2b340bffc29f1192bfaef62fff095b16fef096b08c5ac975"
 [[files]]
 file = "config/handson_vanilla.properties"
 hash = "9f04a2796fc3cfa35224cbfdee817d4b04af61585583009cece12b2d3edc2152"
+
+[[files]]
+file = "config/herbalbrews-common.toml"
+hash = "2885a870b53534c8f8d3c580973a1fee8a303e7919b482b7ccf946bb6822d6ba"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -390,7 +470,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "e078d1237cfe2560724af016f9f43dd9fe79426dc6cad8d2747643a4a210c92c"
+hash = "3a27947060c4659291acc1791cdbac2e028250b4816f361a63307c02de108981"
 
 [[files]]
 file = "config/irons_artifice-client.toml"
@@ -450,7 +530,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "603d868f0101e1c31241afbf2fc914b598ec1207658a833231a5b3d06672dd12"
+hash = "f79c582aec533c4f0176e1db8d5144fca8d0ac4e90e8f614fd385aea528a0d52"
 
 [[files]]
 file = "config/lambdynlights.toml"
@@ -471,6 +551,14 @@ hash = "2e0eed967110c4fb2639f778388f5ea64a82781ccf75cdf43f44a971ed9c6b27"
 [[files]]
 file = "config/lootr-common.toml"
 hash = "4723a176b1e5fe7a42013245bb284ad240ba147cc8f3fac3d2d78e12b6f5eb5b"
+
+[[files]]
+file = "config/meadow-common.toml"
+hash = "5df0e441589a01fa8268587d31c855603566b45bbf8f75a0646933438ea1c7a1"
+
+[[files]]
+file = "config/meadow-startup.toml"
+hash = "8f8ce24277be73a687f51e745f972b9c4ec07efee7cc440ecab7216e0c7d0930"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -581,6 +669,18 @@ file = "config/sablejade-client.toml"
 hash = "2d6d13001c969cb509a900b7f8959bf62e0a32e974a93353704a8a18160036dd"
 
 [[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "f63f94b985285add146c73a8747d278cec3d386807855b25de0e1db9962c153f"
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "fd304c0285bd3c5f201376d8845c2811b0db87cca9fb2679d1890a3bf8321a28"
+
+[[files]]
+file = "config/sereneseasonsplus-common.toml"
+hash = "9f38aaa718003c14232dc4abbb91d399bfb3e8fa11ad6d69ba04cbb287b1225b"
+
+[[files]]
 file = "config/simplyswords/compatibility.toml"
 hash = "e7a5c5756ccadd5d968049a8820c83dce700d7d478a843385688d38d135a9217"
 
@@ -627,6 +727,10 @@ hash = "3a5b0f383352483c0afb34cad7800ab7757b70d0028e6edbdb4c67b1762b829d"
 [[files]]
 file = "config/sliceanddice-common.toml"
 hash = "8c17330d9f9804cd1540b0f442c7f7b7d1dbd3ccb3e22f6c4af222753ffd49ac"
+
+[[files]]
+file = "config/smoker-common.toml"
+hash = "a4adbcba79204c7a59362b49035447094a0f274db2372417e710c1209bc9cc88"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -809,12 +913,28 @@ file = "config/vanillabackport-common.toml"
 hash = "a7a8f1d8bb8c87e6eee42ae6f87dc63506be52db2bdc772044b8fe04bd2aeb80"
 
 [[files]]
+file = "config/vinery-common.toml"
+hash = "1af52fc7d463e3763763acac682490be99a155d81b2d3b3e480a689750e89287"
+
+[[files]]
 file = "config/visualworkbench-client.toml"
 hash = "d4618e607b629668b7f10e8641667c2104799627546173a142f45317f773b7d3"
 
 [[files]]
+file = "config/whitenoise-client.toml"
+hash = "00c6e34f0adbb41db954d296fd7c55dc3412463a38038dc836626433dd7f6d92"
+
+[[files]]
+file = "config/wildernature-common.toml"
+hash = "a439cd6c416bd441f8b9d14a7e91391c9527def44a5460cabe56c07db253b34f"
+
+[[files]]
 file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
+file = "defaultconfigs/biolith/general.json"
+hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.core.config"
@@ -901,26 +1021,6 @@ metafile = true
 [[files]]
 file = "mods/balm.pw.toml"
 hash = "2bbc6dc8b4a76f76d48fdd1f2ec3b7fffee2366a6a4577b401bceb85305563fd"
-metafile = true
-
-[[files]]
-file = "mods/better-combat-aeronautics-compat.pw.toml"
-hash = "994bb639f45dda081947e939f30bcbae4bb375030c60fe5e6040c1de1abeb68b"
-metafile = true
-
-[[files]]
-file = "mods/better-combat-x-cataclysm-spellbooks-compatibility.pw.toml"
-hash = "e4bf02ccc55cfd1dcc829e9e0beb0ae8bbb3ee3de121303711d654bb8f4863cb"
-metafile = true
-
-[[files]]
-file = "mods/better-combat.pw.toml"
-hash = "68d7fc4f93ae7945da2a7a192fde32c3cab6c502125c448401b921c50e202d80"
-metafile = true
-
-[[files]]
-file = "mods/bettercombatpunchyfix.pw.toml"
-hash = "a2d4807d315fe83d48a8f47a15a4df9bd52a42cd31cbfeceddd33ad410059d20"
 metafile = true
 
 [[files]]
@@ -1114,11 +1214,6 @@ hash = "ddc345709f3dffcce597dd37ab8fc4ef7ea1612d33e17153d5b2b552baa79a64"
 metafile = true
 
 [[files]]
-file = "mods/emf-compat-better-combat.pw.toml"
-hash = "9761e4d1c8968a56afbc54c14a04b980688da604f4ff01a654bb908d80d576f4"
-metafile = true
-
-[[files]]
 file = "mods/emf-compat-core.pw.toml"
 hash = "999725e5602230883207f20458396f79d9cb732091ddac901e1c9ae86d248098"
 metafile = true
@@ -1266,11 +1361,6 @@ metafile = true
 [[files]]
 file = "mods/handson-letsdo.pw.toml"
 hash = "819d6721e5761ae2838bb733b76ff7f39edfa90c19e570f4700cc22e34ee8708"
-metafile = true
-
-[[files]]
-file = "mods/handson-vanilla.pw.toml"
-hash = "8c127b0f776085672d3ac0692fa04dffe559be0f8b8b420c5fe467fb4041ce24"
 metafile = true
 
 [[files]]
