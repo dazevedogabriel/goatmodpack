@@ -1578,6 +1578,11 @@ hash = "5663857f4fc71610500e36503c63eb752373bbdeebad070b24c3d83ace717f20"
 metafile = true
 
 [[files]]
+file = "mods/ambient-odyssey-streams-mine-cells-compat.pw.toml"
+hash = "6cbba96db34eec42756e3c049b65a629e2b0ff4d3689723e0f92876a466f8e1d"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "74c7c1dcaa1ed32f206dba2805a3396f815688798e0a6ea9eb4d8a05ad6e4776"
 metafile = true
@@ -2755,6 +2760,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
 hash = "4eae76e6eb0914e930f05210830745b8278d4d5f7e1a424e127da9bfd1355b3c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/minecells.pw.toml"
+hash = "d669718b63c730bc6f50a7234c8c9283597230101d2fe5bc37a5b1257fd2c3fd"
 metafile = true
 
 [[files]]

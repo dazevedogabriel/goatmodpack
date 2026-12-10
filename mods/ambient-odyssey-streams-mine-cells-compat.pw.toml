@@ -1,0 +1,12 @@
+name = "Ambient Odyssey Streams Mine Cells Compat"
+filename = "ambientodyssey-streams-minecells-compat-0.1.1-experimental.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "134cd202104d0f4f226646ac45981c2f4cb92e57"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9984705
+project-id = 1748588
