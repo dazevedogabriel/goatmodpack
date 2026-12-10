@@ -76,5 +76,9 @@
   "minecraft:villager_profession": null,
   "minecraft:waxed": null,
   "minecraft:zombie_villager": null,
-  "sablejade:physics_tooltip": null
+  "quark:oretoise_eating_cooldown": null,
+  "sablejade:physics_tooltip": null,
+  "supplementaries:hat_stand": null,
+  "supplementaries:present": null,
+  "supplementaries:safe": null
 }

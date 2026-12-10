@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_end"
+	group: ""
+	icon: { count: 1, id: "minecraft:end_portal_frame" }
+	id: "7051E458F3B286AA"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: []
+			id: "26149FFBBD6964B6"
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{ id: "D6F54E12886061A3", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ count: 12L, id: "53A854D4E2978C38", item: { count: 1, id: "minecraft:ender_eye" }, type: "item" }
+			]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["26149FFBBD6964B6"]
+			id: "A87BC9B1B8A38D3A"
+			icon: { count: 1, id: "minecraft:stone_bricks" }
+			rewards: [
+				{ id: "68907E91BD06209A", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ id: "84C4C8546CEC4A4E", structure: "betterstrongholds:stronghold", type: "structure" }
+			]
+			x: 1.75d
+			y: 0d
+		}
+		{
+			dependencies: ["A87BC9B1B8A38D3A"]
+			id: "0AC1E13288F1A67A"
+			icon: { count: 1, id: "minecraft:end_stone" }
+			rewards: [
+				{ id: "D113CEE54FF4AF4E", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ dimension: "minecraft:the_end", id: "C42624A6D37B8E30", type: "dimension" }
+			]
+			x: 3.5d
+			y: 0d
+		}
+		{
+			dependencies: ["0AC1E13288F1A67A"]
+			id: "9D4F71DEFCA13968"
+			shape: "gear"
+			size: 2d
+			rewards: [
+				{ id: "8D9C4A41D199B1FA", type: "xp_levels", xp_levels: 30 }
+				{ count: 2, id: "6B9152DCA5EDDC05", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "minecraft:ender_dragon", id: "E71639209FAC1AE8", type: "kill", value: 1L }
+			]
+			x: 5.25d
+			y: 0d
+		}
+		{
+			dependencies: ["9D4F71DEFCA13968"]
+			id: "A89BC29DCDA8AE67"
+			icon: { count: 1, id: "minecraft:purpur_block" }
+			rewards: [
+				{ id: "5814E09987CEB5E3", type: "xp_levels", xp_levels: 10 }
+			]
+			tasks: [
+				{ id: "03F3E7345BF431E4", structure: "minecraft:end_city", type: "structure" }
+			]
+			x: 7d
+			y: -1.5d
+		}
+		{
+			dependencies: ["9D4F71DEFCA13968"]
+			id: "BC5E5CD2A679C1A0"
+			icon: { count: 1, id: "minecraft:chorus_fruit" }
+			rewards: [
+				{ id: "B1DAC0770E9F5789", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ id: "DDFB5C4417FCC18C", structure: "explorify:end_shipwreck", type: "structure" }
+			]
+			x: 7d
+			y: 0d
+		}
+		{
+			dependencies: ["A89BC29DCDA8AE67"]
+			id: "D2C21E1F74E28D1A"
+			rewards: [
+				{ id: "BE7A995BCFFFE4D4", type: "xp_levels", xp_levels: 10 }
+				{ count: 32, id: "F45B62877D6D8FFF", item: { count: 1, id: "minecraft:firework_rocket" }, type: "item" }
+			]
+			tasks: [
+				{ count: 1L, id: "262D8C249B29F309", item: { count: 1, id: "minecraft:elytra" }, type: "item" }
+			]
+			x: 8.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["A89BC29DCDA8AE67"]
+			id: "2E41B2102D876C75"
+			rewards: [
+				{ id: "2FECEE7AB2E4B7B8", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ count: 8L, id: "DAEB04260C7DE49B", item: { count: 1, id: "minecraft:shulker_shell" }, type: "item" }
+			]
+			x: 8.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["9D4F71DEFCA13968"]
+			id: "3433FF2B05245D49"
+			rewards: [
+				{ id: "790558EEFE8D740C", type: "xp_levels", xp_levels: 10 }
+			]
+			tasks: [
+				{ count: 1L, id: "2BD646C778D4A1A9", item: { count: 1, id: "minecraft:dragon_egg" }, type: "item" }
+			]
+			x: 7d
+			y: 1.5d
+		}
+	]
+}

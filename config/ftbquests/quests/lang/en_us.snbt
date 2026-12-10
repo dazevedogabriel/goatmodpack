@@ -1,0 +1,508 @@
+{
+	"chapter.65903443AC009AE7.title": "&aPrimeiros Passos"
+	"chapter.65903443AC009AE7.chapter_subtitle": [
+		"O básico para sobreviver às primeiras noites."
+	]
+	"quest.6A3E25A8831C413F.title": "Uma bancada de trabalho"
+	"quest.6A3E25A8831C413F.quest_desc": [
+		"Todo começo de mundo passa por aqui."
+		""
+		"Junte madeira e faça uma &eBancada de Trabalho&r."
+	]
+	"quest.131FB10E209042ED.title": "Ferramentas de pedra"
+	"quest.131FB10E209042ED.quest_desc": [
+		"Uma picareta de pedra já abre caminho para o ferro."
+	]
+	"quest.DA80561146AD3ACD.title": "Fogo controlado"
+	"quest.DA80561146AD3ACD.quest_desc": [
+		"Com uma fornalha você cozinha comida e derrete minério."
+	]
+	"quest.28872B20B54E4E33.title": "Dormir em paz"
+	"quest.28872B20B54E4E33.quest_desc": [
+		"Durma numa cama para pular a noite e marcar seu ponto de renascimento."
+		""
+		"Uma &eBarraca&r ou &eSaco de Dormir&r do Camping também ajudam em viagens."
+	]
+	"quest.5CDA18C6B106D9AE.title": "Mais espaço"
+	"quest.5CDA18C6B106D9AE.quest_desc": [
+		"Uma &eMochila&r (Sophisticated Backpacks) carrega muita coisa e aceita melhorias."
+		""
+		"Melhorias como &ePickup&r e &eMagnet&r recolhem itens sozinhas."
+	]
+	"quest.E6CE6E0A05C2A753.title": "Idade do Ferro"
+	"quest.E6CE6E0A05C2A753.quest_desc": [
+		"Derreta minério de ferro na fornalha."
+	]
+	"quest.0FAD251CE5B1F043.title": "Bem protegido"
+	"quest.0FAD251CE5B1F043.quest_desc": [
+		"Um peitoral e um escudo de ferro fazem muita diferença contra os mobs deste pack."
+	]
+	"quest.390A05541FB888EB.title": "Mochila reforçada"
+	"quest.390A05541FB888EB.quest_desc": [
+		"Melhore a mochila para a versão de ferro e ganhe mais espaço."
+	]
+	"quest.B11FA9F744E802C3.title": "Bússola da Natureza"
+	"quest.B11FA9F744E802C3.quest_desc": [
+		"A &eNature's Compass&r encontra qualquer bioma. Muito útil com o Terralith."
+	]
+	"quest.1E8B708471435ACB.title": "Diamantes!"
+	"quest.1E8B708471435ACB.quest_desc": [
+		"Desça fundo. As cavernas da YUNG escondem muita coisa, mas também muito perigo."
+	]
+	"quest.CC2EAD0216B4D412.title": "Mesa de encantamentos"
+	"quest.CC2EAD0216B4D412.quest_desc": [
+		"Monte uma mesa de encantamentos. Com o &eEasy Magic&r os encantamentos ficam visíveis e os itens não somem da mesa."
+	]
+	"quest.CDB24A4B21D20A45.title": "Rumo ao Nether"
+	"quest.CDB24A4B21D20A45.quest_desc": [
+		"Construa um portal e entre no Nether. O capítulo &6Exploração&r continua de lá."
+	]
+	"chapter.A8128FD5D9F0277E.title": "&6Create"
+	"chapter.A8128FD5D9F0277E.chapter_subtitle": [
+		"Engrenagens, máquinas e fábricas."
+	]
+	"quest.A1ADFB22A52853CF.title": "Liga de Andesito"
+	"quest.A1ADFB22A52853CF.quest_desc": [
+		"A base de tudo no Create. Misture andesito com pepita de ferro ou zinco."
+	]
+	"quest.9FB4FCD22E8CB2E9.title": "Chave inglesa"
+	"quest.9FB4FCD22E8CB2E9.quest_desc": [
+		"Gira, desmonta e ajusta peças do Create. Clique com Shift para recolher um bloco."
+	]
+	"quest.35D3989F35E36707.title": "Eixos e engrenagens"
+	"quest.35D3989F35E36707.quest_desc": [
+		"Eixos e engrenagens transmitem a força de rotação entre as máquinas."
+	]
+	"quest.17891819EDB18B8A.title": "Primeira fonte de força"
+	"quest.17891819EDB18B8A.quest_desc": [
+		"Uma roda d'água num rio já move as primeiras máquinas."
+	]
+	"quest.C4F733D64C606F75.title": "Óculos de engenheiro"
+	"quest.C4F733D64C606F75.quest_desc": [
+		"Com os óculos você vê a velocidade e o estresse da rede."
+	]
+	"quest.8EE5084DE2BEFFC9.title": "Carcaça de andesito"
+	"quest.8EE5084DE2BEFFC9.quest_desc": [
+		"A maioria das máquinas básicas usa carcaça de andesito."
+	]
+	"quest.81BF31FDC2B9411E.title": "Moinho"
+	"quest.81BF31FDC2B9411E.quest_desc": [
+		"Mói minérios e plantas. Rende pó e corantes."
+	]
+	"quest.5DA14B29DDDCA18D.title": "Esteiras e depósitos"
+	"quest.5DA14B29DDDCA18D.quest_desc": [
+		"Esteiras levam itens de uma máquina para outra."
+	]
+	"quest.58E25975A5F488AB.title": "Prensa mecânica"
+	"quest.58E25975A5F488AB.quest_desc": [
+		"Faz chapas de metal e, com uma bacia, compacta itens."
+	]
+	"quest.8EADB859C7947092.title": "Ventilador"
+	"quest.8EADB859C7947092.quest_desc": [
+		"Sopra itens por água (lavagem), fogo (cozimento) ou lava (fundição)."
+	]
+	"quest.5CA50EE741F07C8F.title": "Coleta automática"
+	"quest.5CA50EE741F07C8F.quest_desc": [
+		"Furadeira e serra mecânicas quebram blocos e cortam árvores sozinhas."
+	]
+	"quest.B45ED37249256CB4.title": "Bacia e misturador"
+	"quest.B45ED37249256CB4.quest_desc": [
+		"Misture ingredientes. Algumas receitas precisam de calor."
+	]
+	"quest.2661AF7AFE3F8523.title": "Zinco"
+	"quest.2661AF7AFE3F8523.quest_desc": [
+		"Procure minério de zinco nas camadas médias do mundo."
+	]
+	"quest.5822EE9062E9B1FE.title": "Queimador de Blaze"
+	"quest.5822EE9062E9B1FE.quest_desc": [
+		"Prenda um blaze num queimador para aquecer a bacia. Alimente com carvão ou madeira."
+	]
+	"quest.E158E0EBCCEFFBE9.title": "Rodas trituradoras"
+	"quest.E158E0EBCCEFFBE9.quest_desc": [
+		"Duas rodas trituradoras rendem mais que o moinho e dão subprodutos."
+	]
+	"quest.D0A80BBE0602DC86.title": "Latão"
+	"quest.D0A80BBE0602DC86.quest_desc": [
+		"Misture cobre e zinco numa bacia aquecida."
+	]
+	"quest.39CF6F3DC33334F8.title": "Carcaça de cobre e fluidos"
+	"quest.39CF6F3DC33334F8.quest_desc": [
+		"Canos, bombas e tanques movem líquidos."
+	]
+	"quest.FE916EA74102CB83.title": "Motor a vapor"
+	"quest.FE916EA74102CB83.quest_desc": [
+		"Caldeira com queimador e água vira força de sobra."
+	]
+	"quest.717D5FCC1B70C7AC.title": "Carcaça de latão"
+	"quest.717D5FCC1B70C7AC.quest_desc": [
+		"A porta de entrada para as máquinas avançadas."
+	]
+	"quest.E5E72658780E5EB5.title": "Tubos eletrônicos"
+	"quest.E5E72658780E5EB5.quest_desc": [
+		"Usados em máquinas inteligentes."
+	]
+	"quest.FFE80F54079C69E6.title": "Mecanismo de precisão"
+	"quest.FFE80F54079C69E6.quest_desc": [
+		"Feito por montagem sequencial. Use um depósito, prensa e implantador."
+	]
+	"quest.1ADEA81CC40F4448.title": "Implantador"
+	"quest.1ADEA81CC40F4448.quest_desc": [
+		"Usa itens nos blocos como se fosse um jogador."
+	]
+	"quest.1C7B2E32F51043B3.title": "Braço mecânico"
+	"quest.1C7B2E32F51043B3.quest_desc": [
+		"Pega e entrega itens entre várias máquinas."
+	]
+	"quest.8B924CB6BE2F70E3.title": "Artesão mecânico"
+	"quest.8B924CB6BE2F70E3.quest_desc": [
+		"Monta receitas grandes automaticamente."
+	]
+	"quest.6AE84AA2349FA899.title": "Esquemas"
+	"quest.6AE84AA2349FA899.quest_desc": [
+		"Copie construções e deixe o canhão de esquemas montá-las."
+	]
+	"quest.36D14A66A92ED7EE.title": "Trens"
+	"quest.36D14A66A92ED7EE.quest_desc": [
+		"Trilhos e controles. Construa uma locomotiva!"
+	]
+	"quest.3FA1CA9A86CE48DA.title": "Logística"
+	"quest.3FA1CA9A86CE48DA.quest_desc": [
+		"Embale e distribua itens por toda a base com empacotadores e o ticker de estoque."
+	]
+	"quest.74F56F6501BF6C9D.title": "Aeronáutica"
+	"quest.74F56F6501BF6C9D.quest_desc": [
+		"Hélices e queimadores de ar quente. Hora de voar!"
+	]
+	"quest.0DEBCC8F6F283EAA.title": "Levitite"
+	"quest.0DEBCC8F6F283EAA.quest_desc": [
+		"Um material que flutua sozinho. Perfeito para naves."
+	]
+	"chapter.13CCDFFF0CB1826C.title": "&2Fazenda e Cozinha"
+	"chapter.13CCDFFF0CB1826C.chapter_subtitle": [
+		"Plantar, criar e cozinhar."
+	]
+	"quest.89E27D77165E529A.title": "Faca de pedra"
+	"quest.89E27D77165E529A.quest_desc": [
+		"Facas colhem palha e cortam ingredientes na tábua."
+	]
+	"quest.5576D93B911A332F.title": "Tábua de corte"
+	"quest.5576D93B911A332F.quest_desc": [
+		"Clique com a faca na tábua para cortar ingredientes."
+	]
+	"quest.9D6B0EE3E3B747B4.title": "Novas culturas"
+	"quest.9D6B0EE3E3B747B4.quest_desc": [
+		"Ache tomate, repolho e arroz em plantas selvagens."
+	]
+	"quest.1AA38E50CCDFC688.title": "Fogão"
+	"quest.1AA38E50CCDFC688.quest_desc": [
+		"Panela e frigideira precisam de calor por baixo."
+	]
+	"quest.F02966EFB9209833.title": "Panela"
+	"quest.F02966EFB9209833.quest_desc": [
+		"Cozinhe refeições que matam a fome e dão efeitos."
+	]
+	"quest.EA7BD66788393D3D.title": "Solo rico"
+	"quest.EA7BD66788393D3D.quest_desc": [
+		"Composto orgânico vira solo rico, que acelera as plantas."
+	]
+	"quest.383998215D9AFDAB.title": "Hambúrguer"
+	"quest.383998215D9AFDAB.quest_desc": [
+		"Um lanche de verdade."
+	]
+	"quest.F2BC75393C73CD43.title": "Torta de pastor"
+	"quest.F2BC75393C73CD43.quest_desc": [
+		"Uma refeição para a família toda."
+	]
+	"quest.03D150BE01476104.title": "Estações do ano"
+	"quest.03D150BE01476104.quest_desc": [
+		"Com o &eSerene Seasons&r cada planta cresce só em certas estações. O calendário mostra a estação atual."
+	]
+	"quest.6F4A5ED0791E64E6.title": "Sensor de estação"
+	"quest.6F4A5ED0791E64E6.quest_desc": [
+		"Emite redstone conforme a estação. Bom para automatizar estufas."
+	]
+	"quest.D21015C79737B587.title": "Cocho"
+	"quest.D21015C79737B587.quest_desc": [
+		"Coloque comida no cocho e os animais próximos comem e se reproduzem sozinhos."
+	]
+	"quest.6BE6D7AAD2E7B559.title": "Silo"
+	"quest.6BE6D7AAD2E7B559.quest_desc": [
+		"O silo do &eFarm & Charm&r seca grãos e ervas."
+	]
+	"quest.C82CA6AFED5DA503.title": "Tigela de preparo"
+	"quest.C82CA6AFED5DA503.quest_desc": [
+		"Prepare massas e misturas do Farm & Charm."
+	]
+	"quest.998842703D89079A.title": "Queijo"
+	"quest.998842703D89079A.quest_desc": [
+		"Use a prensa de queijo do &eMeadow&r com leite."
+	]
+	"quest.FE5B3C19B4251F4B.title": "Confeitaria"
+	"quest.FE5B3C19B4251F4B.quest_desc": [
+		"A estação de bolos do &eBakery&r faz bolos e tortas."
+	]
+	"quest.9994629654B86A47.title": "Cervejaria"
+	"quest.9994629654B86A47.quest_desc": [
+		"Monte uma estação de cerveja do &eBrewery&r."
+	]
+	"quest.DD55820836AE9D68.title": "Chá"
+	"quest.DD55820836AE9D68.quest_desc": [
+		"Uma chaleira do &eHerbal Brews&r para chás e café."
+	]
+	"chapter.0C5972F7B3FD2E9B.title": "&dMagia"
+	"chapter.0C5972F7B3FD2E9B.chapter_subtitle": [
+		"Feitiços, pergaminhos e encantamentos."
+	]
+	"quest.E5C03AF8A6965261.title": "Essência arcana"
+	"quest.E5C03AF8A6965261.quest_desc": [
+		"Vem de minérios arcanos, de magos derrotados e de baús de estruturas."
+	]
+	"quest.50F40062FB0C8ED8.title": "Mesa de inscrição"
+	"quest.50F40062FB0C8ED8.quest_desc": [
+		"Coloque um livro de feitiços e grave pergaminhos nele."
+	]
+	"quest.975DBEB21138C015.title": "Primeiro pergaminho"
+	"quest.975DBEB21138C015.quest_desc": [
+		"Ache um pergaminho em baús ou faça um na forja."
+	]
+	"quest.1535B5E17E1A3E94.title": "Livro de aprendiz"
+	"quest.1535B5E17E1A3E94.quest_desc": [
+		"Um livro com mais espaços para feitiços."
+	]
+	"quest.A10017AC7F5D520C.title": "Forja de pergaminhos"
+	"quest.A10017AC7F5D520C.quest_desc": [
+		"Crie pergaminhos com tinta e papel."
+	]
+	"quest.436A2BC44BF05DF5.title": "Caldeirão do alquimista"
+	"quest.436A2BC44BF05DF5.quest_desc": [
+		"Faz tintas, poções e recicla pergaminhos."
+	]
+	"quest.68431F4F96F33D60.title": "Bigorna arcana"
+	"quest.68431F4F96F33D60.quest_desc": [
+		"Melhora feitiços e equipamentos mágicos."
+	]
+	"quest.F79563055C5B7430.title": "Orbe de melhoria"
+	"quest.F79563055C5B7430.quest_desc": [
+		"Aplique na armadura mágica pela bigorna arcana."
+	]
+	"quest.951F944D92769DDD.title": "Livro encantado"
+	"quest.951F944D92769DDD.quest_desc": [
+		"Mais espaços, mais poder."
+	]
+	"quest.CA4F1E7D0F92120A.title": "Codex antigo"
+	"quest.CA4F1E7D0F92120A.quest_desc": [
+		"O melhor livro de feitiços. Dizem que guarda segredos dos reis mortos."
+	]
+	"quest.0926E2DFF314889A.title": "Infusor de encantamentos"
+	"quest.0926E2DFF314889A.quest_desc": [
+		"O &eEnchanting Infuser&r deixa você escolher o encantamento exato."
+	]
+	"quest.E4D5BB419932F1A1.title": "Infusor avançado"
+	"quest.E4D5BB419932F1A1.quest_desc": [
+		"Permite encantamentos de nível mais alto e reparos."
+	]
+	"chapter.069C679232E979CF.title": "&bExploração"
+	"chapter.069C679232E979CF.chapter_subtitle": [
+		"Estruturas, dimensões e tesouros."
+	]
+	"quest.9667A891E62D3CCD.title": "Uma vila"
+	"quest.9667A891E62D3CCD.quest_desc": [
+		"Encontre uma vila. Elas variam bastante conforme o bioma."
+	]
+	"quest.F4AF3D9DF8CAE6E5.title": "Uma taverna"
+	"quest.F4AF3D9DF8CAE6E5.quest_desc": [
+		"Uma taverna do &eExplorify&r. Descanse um pouco."
+	]
+	"quest.07A955D22A787978.title": "Templo do deserto"
+	"quest.07A955D22A787978.quest_desc": [
+		"Os templos do deserto da YUNG são cheios de armadilhas."
+	]
+	"quest.60F458DE404A6692.title": "Templo da selva"
+	"quest.60F458DE404A6692.quest_desc": [
+		"Cuidado com as armadilhas de flechas."
+	]
+	"quest.7CC3A3DEAA664B6C.title": "Cabana da bruxa"
+	"quest.7CC3A3DEAA664B6C.quest_desc": [
+		"Uma cabana no pântano. Alguém mora lá..."
+	]
+	"quest.DD0C448A0C85A670.title": "Monumento oceânico"
+	"quest.DD0C448A0C85A670.quest_desc": [
+		"O monumento da YUNG é ainda maior. Leve poções de respiração aquática."
+	]
+	"quest.7B15400311B1E202.title": "Cemitério"
+	"quest.7B15400311B1E202.quest_desc": [
+		"Um cemitério grande do &eGraveyard&r. Melhor visitar de dia."
+	]
+	"quest.72897BCBFE2E65B4.title": "Navio pirata"
+	"quest.72897BCBFE2E65B4.quest_desc": [
+		"Os piratas do &eAquamirae&r ficam no oceano gelado."
+	]
+	"quest.F8FF6EEE335C232B.title": "Cavernas congeladas"
+	"quest.F8FF6EEE335C232B.quest_desc": [
+		"Um bioma de caverna da YUNG."
+	]
+	"quest.A246394E21EED03E.title": "O Nether"
+	"quest.A246394E21EED03E.quest_desc": [
+		"Entre no Nether."
+	]
+	"quest.2F43E326935246FF.title": "Fortaleza do Nether"
+	"quest.2F43E326935246FF.quest_desc": [
+		"As fortalezas da YUNG são labirintos enormes."
+	]
+	"quest.6ED02A78A58A42FB.title": "Vila piglin"
+	"quest.6ED02A78A58A42FB.quest_desc": [
+		"Uma vila de piglins do &eIncendium&r. Use ouro!"
+	]
+	"quest.D0025418EAE4FB9B.title": "Castelo proibido"
+	"quest.D0025418EAE4FB9B.quest_desc": [
+		"A maior estrutura do Incendium."
+	]
+	"quest.9743D365B067E3B2.title": "Netherite"
+	"quest.9743D365B067E3B2.quest_desc": [
+		"Ache detritos ancestrais e faça um lingote de netherite."
+	]
+	"chapter.0B71BA0B77E6EA4E.title": "&cBosses"
+	"chapter.0B71BA0B77E6EA4E.chapter_subtitle": [
+		"Do mais fácil ao mais difícil. Vá preparado."
+	]
+	"quest.518B9215DF137304.title": "Mutantes"
+	"quest.518B9215DF137304.quest_desc": [
+		"Zumbis e esqueletos mutantes aparecem à noite."
+	]
+	"quest.7412436C464491EF.title": "Cabeça de Abóbora"
+	"quest.7412436C464491EF.quest_desc": [
+		"O &eSir Pumpkinhead&r (Born in Chaos) cavalga nas noites de outono."
+	]
+	"quest.F035B9CC23496A9B.title": "Ferrous Wroughtnaut"
+	"quest.F035B9CC23496A9B.quest_desc": [
+		"Um cavaleiro de ferro numa câmara subterrânea. Ataque pelas costas quando ele travar o machado."
+	]
+	"quest.C177B24BEA9547B7.title": "Creeper mutante"
+	"quest.C177B24BEA9547B7.quest_desc": [
+		"Não fique perto quando ele carregar."
+	]
+	"quest.F22C534205CC55C7.title": "Supreme Bonescaller"
+	"quest.F22C534205CC55C7.quest_desc": [
+		"Um necromante do Born in Chaos que invoca esqueletos sem parar."
+	]
+	"quest.451914257E161BC5.title": "Campeão corrompido"
+	"quest.451914257E161BC5.quest_desc": [
+		"O lich preso na prisão do &eGraveyard&r."
+	]
+	"quest.35D7292134129D5F.title": "Frostmaw"
+	"quest.35D7292134129D5F.quest_desc": [
+		"Um gigante de gelo que dorme nos biomas nevados."
+	]
+	"quest.39703E053F586C3E.title": "Umvuthi, o Pássaro-Sol"
+	"quest.39703E053F586C3E.quest_desc": [
+		"O líder dos Umvuthana, nas savanas."
+	]
+	"quest.D3F66284084D64A5.title": "O Rei Morto"
+	"quest.D3F66284084D64A5.quest_desc": [
+		"Descansa nas catacumbas do &eIron's Spellbooks&r."
+	]
+	"quest.6A37C22CC92DC31A.title": "Capitã Cornelia"
+	"quest.6A37C22CC92DC31A.quest_desc": [
+		"O fantasma da capitã assombra o navio pirata do Aquamirae."
+	]
+	"quest.38BB972FCB979757.title": "Enderman mutante"
+	"quest.38BB972FCB979757.quest_desc": [
+		"Ele teleporta e arremessa blocos."
+	]
+	"quest.39B5A61FB5DAAFD3.title": "Night Lich"
+	"quest.39B5A61FB5DAAFD3.quest_desc": [
+		"O lich da torre gelada do &eBosses of Mass Destruction&r."
+	]
+	"quest.A0812A11123CFAA0.title": "Tyros, o Primeiro Portador da Chama"
+	"quest.A0812A11123CFAA0.quest_desc": [
+		"O eco de Tyros guarda a torre do piromante."
+	]
+	"quest.B28020F223B999F5.title": "Monstrosidade de Netherite"
+	"quest.B28020F223B999F5.quest_desc": [
+		"Na arena em chamas do &eCataclysm&r, no Nether."
+	]
+	"quest.0D1ADA10CFE96BFE.title": "Nether Gauntlet"
+	"quest.0D1ADA10CFE96BFE.quest_desc": [
+		"Um punho gigante numa arena do Nether."
+	]
+	"quest.11E295ED55A27552.title": "Ignis"
+	"quest.11E295ED55A27552.quest_desc": [
+		"O cavaleiro em chamas do Cataclysm, no Nether."
+	]
+	"quest.3E4670B7479F7550.title": "Wither"
+	"quest.3E4670B7479F7550.quest_desc": [
+		"O clássico. Prefira lutar no subsolo."
+	]
+	"quest.70DC1F2A81D6A3BF.title": "Void Blossom"
+	"quest.70DC1F2A81D6A3BF.quest_desc": [
+		"Uma flor gigante e venenosa escondida numa caverna."
+	]
+	"quest.1C952598693A0383.title": "O Leviatã"
+	"quest.1C952598693A0383.quest_desc": [
+		"O guardião da cidade afundada do Cataclysm."
+	]
+	"quest.90EBF1DCC1E2BEDF.title": "Ancient Remnant"
+	"quest.90EBF1DCC1E2BEDF.quest_desc": [
+		"O guardião da pirâmide amaldiçoada no deserto."
+	]
+	"quest.8608C090DA4D30D2.title": "Maledictus"
+	"quest.8608C090DA4D30D2.quest_desc": [
+		"O rei amaldiçoado da prisão congelada."
+	]
+	"quest.FD93AD9EF6F4978E.title": "O Arauto"
+	"quest.FD93AD9EF6F4978E.quest_desc": [
+		"A máquina do Wither no fundo da fábrica antiga do Cataclysm."
+	]
+	"quest.AA60624115AE0603.title": "Scylla"
+	"quest.AA60624115AE0603.quest_desc": [
+		"A senhora das tempestades, na acrópole do Cataclysm."
+	]
+	"quest.36B6878067DCF12B.title": "Obsidilith"
+	"quest.36B6878067DCF12B.quest_desc": [
+		"Um pilar de obsidiana vivo, no End."
+	]
+	"quest.45197ACAA1F6E4A3.title": "Guardião do End"
+	"quest.45197ACAA1F6E4A3.quest_desc": [
+		"O guardião das ruínas do End, no Cataclysm."
+	]
+	"chapter.7051E458F3B286AA.title": "&5The End"
+	"chapter.7051E458F3B286AA.chapter_subtitle": [
+		"A ilha nova do dragão e o que vem depois."
+	]
+	"quest.26149FFBBD6964B6.title": "Olhos do Ender"
+	"quest.26149FFBBD6964B6.quest_desc": [
+		"Pó de blaze e pérolas do ender. Você vai precisar de vários."
+	]
+	"quest.A87BC9B1B8A38D3A.title": "A fortaleza"
+	"quest.A87BC9B1B8A38D3A.quest_desc": [
+		"Siga os olhos até a fortaleza da YUNG."
+	]
+	"quest.0AC1E13288F1A67A.title": "O End"
+	"quest.0AC1E13288F1A67A.quest_desc": [
+		"Ative o portal e entre. A ilha principal foi refeita pelo &eBetter End Island&r."
+	]
+	"quest.9D4F71DEFCA13968.title": "O Ender Dragon"
+	"quest.9D4F71DEFCA13968.quest_desc": [
+		"Destrua os cristais e derrote o dragão."
+	]
+	"quest.A89BC29DCDA8AE67.title": "Cidade do End"
+	"quest.A89BC29DCDA8AE67.quest_desc": [
+		"Passe pelo portal de saída e procure uma cidade do End."
+	]
+	"quest.BC5E5CD2A679C1A0.title": "Naufrágio no End"
+	"quest.BC5E5CD2A679C1A0.quest_desc": [
+		"Um navio perdido do &eExplorify&r, flutuando no vazio."
+	]
+	"quest.D2C21E1F74E28D1A.title": "Élitros"
+	"quest.D2C21E1F74E28D1A.quest_desc": [
+		"As asas que ficam nos navios das cidades do End."
+	]
+	"quest.2E41B2102D876C75.title": "Caixas de shulker"
+	"quest.2E41B2102D876C75.quest_desc": [
+		"Mate shulkers e faça caixas para carregar mais."
+	]
+	"quest.3433FF2B05245D49.title": "O ovo do dragão"
+	"quest.3433FF2B05245D49.quest_desc": [
+		"O troféu. Ele teleporta quando é tocado: use um pistão ou uma tocha."
+	]
+}

@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "magia"
+	group: ""
+	icon: { count: 1, id: "irons_spellbooks:gold_spell_book" }
+	id: "0C5972F7B3FD2E9B"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: []
+			id: "E5C03AF8A6965261"
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{ id: "511BA199B92A0317", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 8L, id: "27ED5A9A1621A825", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }
+			]
+			x: 0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["E5C03AF8A6965261"]
+			id: "50F40062FB0C8ED8"
+			rewards: [
+				{ id: "1A37E3821B6AF522", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 1L, id: "A45E7F622FBBE7C3", item: { count: 1, id: "irons_spellbooks:inscription_table" }, type: "item" }
+			]
+			x: 1.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["E5C03AF8A6965261"]
+			id: "975DBEB21138C015"
+			rewards: [
+				{ id: "0F50AE20E6F00287", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 1L, id: "223596B52B5B61F1", item: { count: 1, id: "irons_spellbooks:scroll" }, type: "item" }
+			]
+			x: 1.75d
+			y: 0d
+		}
+		{
+			dependencies: ["50F40062FB0C8ED8"]
+			id: "1535B5E17E1A3E94"
+			rewards: [
+				{ id: "794B09097D961559", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ count: 1L, id: "77757CA1DE13FD81", item: { count: 1, id: "irons_spellbooks:gold_spell_book" }, type: "item" }
+			]
+			x: 3.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["975DBEB21138C015"]
+			id: "A10017AC7F5D520C"
+			rewards: [
+				{ id: "D507F5937BFF6758", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 1L, id: "E7FE376C58A9596A", item: { count: 1, id: "irons_spellbooks:scroll_forge" }, type: "item" }
+				{ count: 4L, id: "D20787876DFEB56E", item: { count: 1, id: "irons_spellbooks:common_ink" }, type: "item" }
+			]
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["A10017AC7F5D520C"]
+			id: "436A2BC44BF05DF5"
+			rewards: [
+				{ id: "0029A6A97B5D4D8D", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 1L, id: "A0B2C5106983DB04", item: { count: 1, id: "irons_spellbooks:alchemist_cauldron" }, type: "item" }
+			]
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A10017AC7F5D520C"]
+			id: "68431F4F96F33D60"
+			rewards: [
+				{ id: "172A7255A3B8B766", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 1L, id: "FC3B201940503B84", item: { count: 1, id: "irons_spellbooks:arcane_anvil" }, type: "item" }
+			]
+			x: 5.25d
+			y: 0d
+		}
+		{
+			dependencies: ["68431F4F96F33D60"]
+			id: "F79563055C5B7430"
+			rewards: [
+				{ id: "9B9FA77262651AC4", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ count: 1L, id: "FCAE62AC7618F5E1", item: { count: 1, id: "irons_spellbooks:upgrade_orb" }, type: "item" }
+			]
+			x: 7d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1535B5E17E1A3E94"]
+			id: "951F944D92769DDD"
+			rewards: [
+				{ id: "FF5F834BF5782F64", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ count: 1L, id: "0D43472774DC748F", item: { count: 1, id: "irons_spellbooks:diamond_spell_book" }, type: "item" }
+			]
+			x: 5.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["951F944D92769DDD"]
+			id: "CA4F1E7D0F92120A"
+			rewards: [
+				{ id: "E02F4562A65627D7", type: "xp_levels", xp_levels: 10 }
+			]
+			tasks: [
+				{ count: 1L, id: "E3D107A67FD5B5CC", item: { count: 1, id: "irons_spellbooks:netherite_spell_book" }, type: "item" }
+			]
+			x: 7d
+			y: 0.75d
+		}
+		{
+			dependencies: []
+			id: "0926E2DFF314889A"
+			rewards: [
+				{ id: "435183D0C998AB76", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ count: 1L, id: "7DC6DD69C6BEA602", item: { count: 1, id: "enchantinginfuser:enchanting_infuser" }, type: "item" }
+			]
+			x: 0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["0926E2DFF314889A"]
+			id: "E4D5BB419932F1A1"
+			rewards: [
+				{ id: "D85D70BD7BA3F6B4", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ count: 1L, id: "06920B0ABEB6A642", item: { count: 1, id: "enchantinginfuser:advanced_enchanting_infuser" }, type: "item" }
+			]
+			x: 1.75d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,221 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fazenda"
+	group: ""
+	icon: { count: 1, id: "farmersdelight:cooking_pot" }
+	id: "13CCDFFF0CB1826C"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: []
+			id: "89E27D77165E529A"
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{ id: "7CFF632D254FDC4C", type: "xp", xp: 25 }
+			]
+			tasks: [
+				{ count: 1L, id: "17C38A6045C0AB22", item: { count: 1, id: "farmersdelight:flint_knife" }, type: "item" }
+			]
+			x: 0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["89E27D77165E529A"]
+			id: "5576D93B911A332F"
+			rewards: [
+				{ id: "C1AB012A68773121", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 1L, id: "BB5489C5F7B05258", item: { count: 1, id: "farmersdelight:cutting_board" }, type: "item" }
+			]
+			x: 1.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["89E27D77165E529A"]
+			id: "9D6B0EE3E3B747B4"
+			rewards: [
+				{ count: 16, id: "6C20B26DB908A9B3", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }
+			]
+			tasks: [
+				{ count: 1L, id: "FEC32143CA57B02E", item: { count: 1, id: "farmersdelight:tomato" }, type: "item" }
+				{ count: 1L, id: "0BA0E051288A25A4", item: { count: 1, id: "farmersdelight:cabbage" }, type: "item" }
+				{ count: 1L, id: "9780DB67363A57D4", item: { count: 1, id: "farmersdelight:rice" }, type: "item" }
+			]
+			x: 1.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["5576D93B911A332F"]
+			id: "1AA38E50CCDFC688"
+			rewards: [
+				{ id: "B7E702FFD2618591", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 1L, id: "2D72C83237D98850", item: { count: 1, id: "farmersdelight:stove" }, type: "item" }
+			]
+			x: 3.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1AA38E50CCDFC688"]
+			id: "F02966EFB9209833"
+			rewards: [
+				{ id: "DF0E93EDDCFE50BE", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 1L, id: "AC408FB58BA47663", item: { count: 1, id: "farmersdelight:cooking_pot" }, type: "item" }
+			]
+			x: 5.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["9D6B0EE3E3B747B4"]
+			id: "EA7BD66788393D3D"
+			rewards: [
+				{ id: "6FAAD28FEA05D43C", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 1L, id: "9B0A5C759261E5F7", item: { count: 1, id: "farmersdelight:organic_compost" }, type: "item" }
+				{ count: 8L, id: "709186387B456154", item: { count: 1, id: "farmersdelight:rich_soil" }, type: "item" }
+			]
+			x: 3.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["F02966EFB9209833", "9D6B0EE3E3B747B4"]
+			id: "383998215D9AFDAB"
+			rewards: [
+				{ id: "FFE7FF6057CEFF34", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 1L, id: "45D1EAA916F1A86F", item: { count: 1, id: "farmersdelight:hamburger" }, type: "item" }
+			]
+			x: 7d
+			y: 0d
+		}
+		{
+			dependencies: ["383998215D9AFDAB"]
+			id: "F2BC75393C73CD43"
+			rewards: [
+				{ id: "8F16E7057DC6C625", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ count: 1L, id: "E3BD51A7EFCECF30", item: { count: 1, id: "farmersdelight:shepherds_pie_block" }, type: "item" }
+			]
+			x: 8.75d
+			y: 0d
+		}
+		{
+			dependencies: []
+			id: "03D150BE01476104"
+			rewards: [
+				{ id: "64A0885C17F42625", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 1L, id: "F0735529212645CD", item: { count: 1, id: "sereneseasons:calendar" }, type: "item" }
+			]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["03D150BE01476104"]
+			id: "6F4A5ED0791E64E6"
+			rewards: [
+				{ id: "89A5B3B1E6CF6BBF", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 1L, id: "28DAE3EE36233719", item: { count: 1, id: "sereneseasons:season_sensor" }, type: "item" }
+			]
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: []
+			id: "D21015C79737B587"
+			rewards: [
+				{ count: 32, id: "54E4453849902C51", item: { count: 1, id: "minecraft:wheat" }, type: "item" }
+			]
+			tasks: [
+				{ count: 1L, id: "6027F2537C2F9D47", item: { count: 1, id: "animal_feeding_trough:feeding_trough" }, type: "item" }
+			]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["9D6B0EE3E3B747B4"]
+			id: "6BE6D7AAD2E7B559"
+			rewards: [
+				{ id: "57876999FA2554D8", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 1L, id: "05C90263D9CB1238", item: { count: 1, id: "farm_and_charm:silo_wood" }, type: "item" }
+			]
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["5576D93B911A332F"]
+			id: "C82CA6AFED5DA503"
+			rewards: [
+				{ id: "22E9CFF502CF0B79", type: "xp", xp: 50 }
+			]
+			tasks: [
+				{ count: 1L, id: "86B0B26AD841CA23", item: { count: 1, id: "farm_and_charm:crafting_bowl" }, type: "item" }
+			]
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["D21015C79737B587"]
+			id: "998842703D89079A"
+			rewards: [
+				{ id: "CE49B718C395FD85", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 1L, id: "D44453F5331B49CB", item: { count: 1, id: "meadow:cheese_form" }, type: "item" }
+			]
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["C82CA6AFED5DA503"]
+			id: "FE5B3C19B4251F4B"
+			rewards: [
+				{ id: "1F085AD097CABEEE", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 1L, id: "9BDE63A27B634DE4", item: { count: 1, id: "bakery:baker_station" }, type: "item" }
+			]
+			x: 5.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["6BE6D7AAD2E7B559"]
+			id: "9994629654B86A47"
+			rewards: [
+				{ id: "8DA56A218806B1FC", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ count: 1L, id: "C49ABE679C751163", item: { count: 1, id: "brewery:wooden_brewingstation" }, type: "item" }
+			]
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6BE6D7AAD2E7B559"]
+			id: "DD55820836AE9D68"
+			rewards: [
+				{ id: "CA7D4579C93DA6DA", type: "xp", xp: 75 }
+			]
+			tasks: [
+				{ count: 1L, id: "178548682F6AF15F", item: { count: 1, id: "herbalbrews:tea_kettle" }, type: "item" }
+			]
+			x: 5.25d
+			y: 2.25d
+		}
+	]
+}

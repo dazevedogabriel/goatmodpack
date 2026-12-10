@@ -1,0 +1,340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses"
+	group: ""
+	icon: { count: 1, id: "minecraft:wither_skeleton_skull" }
+	id: "0B71BA0B77E6EA4E"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: []
+			id: "518B9215DF137304"
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{ id: "4D3161FE5A30D74A", type: "xp_levels", xp_levels: 5 }
+				{ count: 2, id: "9FE6FADA2BDBE84E", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "mutantmonsters:mutant_zombie", id: "C14977C7BF0EF4E3", type: "kill", value: 1L }
+				{ entity: "mutantmonsters:mutant_skeleton", id: "8B2158FED4323327", type: "kill", value: 1L }
+			]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["518B9215DF137304"]
+			id: "7412436C464491EF"
+			rewards: [
+				{ id: "20BB90681427BC57", type: "xp_levels", xp_levels: 5 }
+				{ count: 2, id: "D51CAE5BB7A74EF4", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "born_in_chaos_v1:sir_pumpkinhead", id: "2C01A87F4BF3F920", type: "kill", value: 1L }
+			]
+			x: 1.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["518B9215DF137304"]
+			id: "F035B9CC23496A9B"
+			rewards: [
+				{ id: "77BDED66161996E8", type: "xp_levels", xp_levels: 5 }
+				{ count: 3, id: "D0758946B6480F2C", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "mowziesmobs:ferrous_wroughtnaut", id: "37B674A47002F806", type: "kill", value: 1L }
+			]
+			x: 1.75d
+			y: 0d
+		}
+		{
+			dependencies: ["518B9215DF137304"]
+			id: "C177B24BEA9547B7"
+			rewards: [
+				{ id: "85BDF6642C22CED7", type: "xp_levels", xp_levels: 5 }
+				{ count: 8, id: "A85B41AD2FD28365", item: { count: 1, id: "minecraft:tnt" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "mutantmonsters:mutant_creeper", id: "11F1DFE8EA4B9D72", type: "kill", value: 1L }
+			]
+			x: 1.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7412436C464491EF"]
+			id: "F22C534205CC55C7"
+			rewards: [
+				{ id: "778F03D3F0D12D07", type: "xp_levels", xp_levels: 8 }
+				{ count: 3, id: "6BF4EC00A4D6EEA1", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "born_in_chaos_v1:supreme_bonescaller", id: "A7BE61A50A5E9E55", type: "kill", value: 1L }
+			]
+			x: 3.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["F22C534205CC55C7"]
+			id: "451914257E161BC5"
+			rewards: [
+				{ id: "ED93761F01F13F2B", type: "xp_levels", xp_levels: 8 }
+				{ count: 4, id: "AC0CAE03EFD6297B", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "graveyard:lich", id: "D14FB162FAA2570D", type: "kill", value: 1L }
+			]
+			x: 5.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["F035B9CC23496A9B"]
+			id: "35D7292134129D5F"
+			rewards: [
+				{ id: "8C71040B33B9ED3B", type: "xp_levels", xp_levels: 10 }
+				{ count: 4, id: "8142688221A025A4", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "mowziesmobs:frostmaw", id: "A6FB3CC95DB1DCBE", type: "kill", value: 1L }
+			]
+			x: 3.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["F035B9CC23496A9B"]
+			id: "39703E053F586C3E"
+			rewards: [
+				{ id: "B23713F33C1DE39C", type: "xp_levels", xp_levels: 10 }
+				{ count: 4, id: "C3EF5474F94785D8", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "mowziesmobs:umvuthi", id: "88AF95B37735CB08", type: "kill", value: 1L }
+			]
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["451914257E161BC5"]
+			id: "D3F66284084D64A5"
+			rewards: [
+				{ id: "654B46FD56681841", type: "xp_levels", xp_levels: 10 }
+				{ count: 16, id: "0AB2D495A99F0842", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "irons_spellbooks:dead_king", id: "8B41279D11D595DE", type: "kill", value: 1L }
+			]
+			x: 7d
+			y: 0d
+		}
+		{
+			dependencies: ["35D7292134129D5F"]
+			id: "6A37C22CC92DC31A"
+			rewards: [
+				{ id: "3772C3883031237D", type: "xp_levels", xp_levels: 10 }
+				{ count: 5, id: "88D3C4357B125A8C", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "aquamirae:captain_cornelia", id: "009377236A150647", type: "kill", value: 1L }
+			]
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["C177B24BEA9547B7"]
+			id: "38BB972FCB979757"
+			rewards: [
+				{ id: "3319C583DC531899", type: "xp_levels", xp_levels: 10 }
+				{ count: 8, id: "D06CA05BF29B4FF8", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "mutantmonsters:mutant_enderman", id: "8BB15008778F02DA", type: "kill", value: 1L }
+			]
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["D3F66284084D64A5", "6A37C22CC92DC31A"]
+			id: "39B5A61FB5DAAFD3"
+			rewards: [
+				{ id: "C6EBAC3D9F384EEA", type: "xp_levels", xp_levels: 12 }
+				{ count: 6, id: "E7BB9F93720E5726", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "bosses_of_mass_destruction:lich", id: "716A03B7009DEBE8", type: "kill", value: 1L }
+			]
+			x: 8.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["D3F66284084D64A5"]
+			id: "A0812A11123CFAA0"
+			rewards: [
+				{ id: "C59E88EA92F77E15", type: "xp_levels", xp_levels: 12 }
+				{ count: 32, id: "9F40871904585E6B", item: { count: 1, id: "irons_spellbooks:arcane_essence" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "irons_spellbooks:fire_boss", id: "B975F7E64109185A", type: "kill", value: 1L }
+			]
+			x: 8.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["39B5A61FB5DAAFD3"]
+			id: "B28020F223B999F5"
+			rewards: [
+				{ id: "82FDE4EBF13B9B11", type: "xp_levels", xp_levels: 15 }
+				{ count: 2, id: "7D07DA33F3C0B69A", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:netherite_monstrosity", id: "D85F9A08DB1D4E58", type: "kill", value: 1L }
+			]
+			x: 10.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["39B5A61FB5DAAFD3"]
+			id: "0D1ADA10CFE96BFE"
+			rewards: [
+				{ id: "3285CE5EC85D9B4A", type: "xp_levels", xp_levels: 15 }
+				{ count: 2, id: "D513311232AA1D6A", item: { count: 1, id: "minecraft:netherite_scrap" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "bosses_of_mass_destruction:gauntlet", id: "064EF6CE09B380C5", type: "kill", value: 1L }
+			]
+			x: 10.5d
+			y: 0d
+		}
+		{
+			dependencies: ["B28020F223B999F5"]
+			id: "11E295ED55A27552"
+			rewards: [
+				{ id: "D939632A028CB905", type: "xp_levels", xp_levels: 20 }
+				{ count: 1, id: "76BE97EE28A98FAB", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:ignis", id: "D5009875CD65F84B", type: "kill", value: 1L }
+			]
+			x: 12.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["B28020F223B999F5", "0D1ADA10CFE96BFE"]
+			id: "3E4670B7479F7550"
+			rewards: [
+				{ id: "75D191AF52B19C83", type: "xp_levels", xp_levels: 20 }
+				{ count: 1, id: "55AC2108FBB6672D", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "minecraft:wither", id: "3D479FF07136A2BC", type: "kill", value: 1L }
+			]
+			x: 12.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["39B5A61FB5DAAFD3"]
+			id: "70DC1F2A81D6A3BF"
+			rewards: [
+				{ id: "1E1C8946E3FBAF9D", type: "xp_levels", xp_levels: 15 }
+				{ count: 8, id: "E62026433E7966D5", item: { count: 1, id: "minecraft:diamond" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "bosses_of_mass_destruction:void_blossom", id: "816A45B9AC1887C0", type: "kill", value: 1L }
+			]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6A37C22CC92DC31A", "B28020F223B999F5"]
+			id: "1C952598693A0383"
+			rewards: [
+				{ id: "A42E607C05EECAEC", type: "xp_levels", xp_levels: 20 }
+				{ count: 1, id: "18D566E22EE8FF85", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:the_leviathan", id: "3F9EBC533C0B236B", type: "kill", value: 1L }
+			]
+			x: 12.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["B28020F223B999F5"]
+			id: "90EBF1DCC1E2BEDF"
+			rewards: [
+				{ id: "FCCB37D033FE40C8", type: "xp_levels", xp_levels: 20 }
+				{ count: 1, id: "4F4FE2027BED69CD", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:ancient_remnant", id: "7D11D3480A7EB933", type: "kill", value: 1L }
+			]
+			x: 12.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["11E295ED55A27552"]
+			id: "8608C090DA4D30D2"
+			rewards: [
+				{ id: "716169FED759D4D5", type: "xp_levels", xp_levels: 20 }
+				{ count: 1, id: "546A60ECD6A6F6D2", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:maledictus", id: "523A95F23C9D7D50", type: "kill", value: 1L }
+			]
+			x: 14d
+			y: -2.25d
+		}
+		{
+			dependencies: ["3E4670B7479F7550"]
+			id: "FD93AD9EF6F4978E"
+			rewards: [
+				{ id: "0C5982674E8E089A", type: "xp_levels", xp_levels: 25 }
+				{ count: 2, id: "3D63588E62DFAC8A", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:the_harbinger", id: "B7F3713EE60EFA8D", type: "kill", value: 1L }
+			]
+			x: 14d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1C952598693A0383"]
+			id: "AA60624115AE0603"
+			rewards: [
+				{ id: "0C573AEEA02B325E", type: "xp_levels", xp_levels: 25 }
+				{ count: 2, id: "5A33FFFF9854B973", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:scylla", id: "BCFF8E01DD79D7D4", type: "kill", value: 1L }
+			]
+			x: 14d
+			y: 0.75d
+		}
+		{
+			dependencies: ["70DC1F2A81D6A3BF", "3E4670B7479F7550"]
+			id: "36B6878067DCF12B"
+			rewards: [
+				{ id: "7592BD12693983EF", type: "xp_levels", xp_levels: 25 }
+				{ count: 2, id: "11063BCBDBC93FF3", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "bosses_of_mass_destruction:obsidilith", id: "7AF940E8B1F918F5", type: "kill", value: 1L }
+			]
+			x: 14d
+			y: 2.25d
+		}
+		{
+			dependencies: ["36B6878067DCF12B", "FD93AD9EF6F4978E"]
+			id: "45197ACAA1F6E4A3"
+			rewards: [
+				{ id: "0F6DEFC94B6160F9", type: "xp_levels", xp_levels: 25 }
+				{ count: 2, id: "ED628A178878CB59", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			tasks: [
+				{ entity: "cataclysm:ender_guardian", id: "DACF633AF6A49878", type: "kill", value: 1L }
+			]
+			x: 15.75d
+			y: 0d
+		}
+	]
+}

@@ -1,0 +1,195 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "exploracao"
+	group: ""
+	icon: { count: 1, id: "minecraft:filled_map" }
+	id: "069C679232E979CF"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: []
+			id: "9667A891E62D3CCD"
+			icon: { count: 1, id: "minecraft:bell" }
+			shape: "gear"
+			size: 1.5d
+			rewards: [
+				{ count: 5, id: "14F7966B939142B0", item: { count: 1, id: "minecraft:emerald" }, type: "item" }
+			]
+			tasks: [
+				{ id: "8445ED9D9F251447", structure: "#minecraft:village", type: "structure" }
+			]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["9667A891E62D3CCD"]
+			id: "F4AF3D9DF8CAE6E5"
+			icon: { count: 1, id: "minecraft:barrel" }
+			rewards: [
+				{ id: "3903FF04F91FED8F", type: "xp", xp: 100 }
+			]
+			tasks: [
+				{ id: "CED684C399BCAAC6", structure: "explorify:tavern", type: "structure" }
+			]
+			x: 1.75d
+			y: -3.75d
+		}
+		{
+			dependencies: ["9667A891E62D3CCD"]
+			id: "07A955D22A787978"
+			icon: { count: 1, id: "minecraft:sandstone" }
+			rewards: [
+				{ id: "8D4DCB0DB0007B81", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ id: "5F199DC2E6802248", structure: "betterdeserttemples:desert_temple", type: "structure" }
+			]
+			x: 1.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["9667A891E62D3CCD"]
+			id: "60F458DE404A6692"
+			icon: { count: 1, id: "minecraft:mossy_cobblestone" }
+			rewards: [
+				{ id: "4D896C5869BC3D2A", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ id: "E535619491D84350", structure: "betterjungletemples:jungle_temple", type: "structure" }
+			]
+			x: 1.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["9667A891E62D3CCD"]
+			id: "7CC3A3DEAA664B6C"
+			icon: { count: 1, id: "minecraft:cauldron" }
+			rewards: [
+				{ id: "3B4DC9C1C7E5E2EC", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ id: "492C6AA485A2DF97", structure: "betterwitchhuts:witch_hut", type: "structure" }
+			]
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["07A955D22A787978"]
+			id: "DD0C448A0C85A670"
+			icon: { count: 1, id: "minecraft:prismarine" }
+			rewards: [
+				{ id: "CDAABC45FEF1D648", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ id: "8420634B2524C7F1", structure: "betteroceanmonuments:ocean_monument", type: "structure" }
+			]
+			x: 3.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["7CC3A3DEAA664B6C"]
+			id: "7B15400311B1E202"
+			icon: { count: 1, id: "minecraft:skeleton_skull" }
+			rewards: [
+				{ id: "8026F7FDE4DCEDFB", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ id: "70998308C692311A", structure: "graveyard:large_graveyard", type: "structure" }
+			]
+			x: 3.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["DD0C448A0C85A670"]
+			id: "72897BCBFE2E65B4"
+			icon: { count: 1, id: "minecraft:oak_boat" }
+			rewards: [
+				{ id: "B0BA3EC16C817664", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ id: "69643D60CF593410", structure: "aquamirae:pirate_ship", type: "structure" }
+			]
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["9667A891E62D3CCD"]
+			id: "F8FF6EEE335C232B"
+			icon: { count: 1, id: "minecraft:packed_ice" }
+			rewards: [
+				{ id: "A35E91050685B917", type: "xp", xp: 150 }
+			]
+			tasks: [
+				{ biome: "yungscavebiomes:frosted_caves", id: "2F9BEF1607E83FDE", type: "biome" }
+			]
+			x: 1.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["9667A891E62D3CCD"]
+			id: "A246394E21EED03E"
+			icon: { count: 1, id: "minecraft:netherrack" }
+			rewards: [
+				{ id: "C36F2DA628DA3335", type: "xp_levels", xp_levels: 3 }
+			]
+			tasks: [
+				{ dimension: "minecraft:the_nether", id: "8BD1F6A1B15ECA11", type: "dimension" }
+			]
+			x: 1.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["A246394E21EED03E"]
+			id: "2F43E326935246FF"
+			icon: { count: 1, id: "minecraft:nether_bricks" }
+			rewards: [
+				{ id: "527E89200DE6F02F", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ id: "A2F5E7FA7FA4FF5D", structure: "betterfortresses:fortress", type: "structure" }
+			]
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["A246394E21EED03E"]
+			id: "6ED02A78A58A42FB"
+			icon: { count: 1, id: "minecraft:gold_ingot" }
+			rewards: [
+				{ id: "E3C3779A8A914B53", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ id: "2B01BE28CA66C948", structure: "incendium:piglin_village", type: "structure" }
+			]
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2F43E326935246FF", "6ED02A78A58A42FB"]
+			id: "D0025418EAE4FB9B"
+			icon: { count: 1, id: "minecraft:blackstone" }
+			rewards: [
+				{ id: "4B31993512422772", type: "xp_levels", xp_levels: 10 }
+			]
+			tasks: [
+				{ id: "E1B74E0ECB4059DE", structure: "incendium:forbidden_castle", type: "structure" }
+			]
+			x: 5.25d
+			y: 0d
+		}
+		{
+			dependencies: ["2F43E326935246FF"]
+			id: "9743D365B067E3B2"
+			rewards: [
+				{ id: "9AE2EF6279FC596B", type: "xp_levels", xp_levels: 10 }
+			]
+			tasks: [
+				{ count: 1L, id: "7FCCC1020FBE47F2", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }
+			]
+			x: 5.25d
+			y: 1.5d
+		}
+	]
+}
